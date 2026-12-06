@@ -27,6 +27,7 @@ gz-5238270,closing,Insolvency: liquidator appointed,Burning Girl Productions Lim
 wd-Q1825008,revival,Dormant house,Alta Car and Engineering Company,Heritage marque,80,1956-01-01,2,1,https://www.wikidata.org/wiki/Q1825008
 wd-Q1754320,revival,Dormant house,Rootes Group,Heritage marque,80,1971-01-01,2,1,https://www.wikidata.org/wiki/Q1754320
 wd-Q530099,revival,Dormant house,Wolseley Motor Company,Heritage marque,80,1975-01-01,2,1,https://www.wikidata.org/wiki/Q530099
+gh-41889031,revival,Abandoned project,NewPipe,Design & craft software,80,2026-12-06,2,3,https://github.com/TeamNewPipe/NewPipe
 im-Q7829333,import,Watches,Tourneau,Watches,80,,2,3,https://nsi.guide/?id=Q7829333
 gz-5237899,closing,Insolvency: liquidator appointed,Classic Racing Cars (Engineering) Ltd,"Classic car, coachbuilding & motorsport",80,2026-10-26,3,2,https://www.thegazette.co.uk/notice/5237899
 gz-5237643,closing,Insolvency: liquidator appointed,Everett Marine Limited,Boat & yacht builder,80,2026-10-26,3,2,https://www.thegazette.co.uk/notice/5237643
@@ -36,7 +37,6 @@ gz-5237649,closing,Insolvency: liquidator appointed,"
 gz-5237013,closing,Insolvency: liquidator appointed,A H - Biotech Limited,Lab & science,80,2026-10-26,3,2,https://www.thegazette.co.uk/notice/5237013
 wd-Q747594,revival,Dormant house,Riley Motor,Heritage marque,79,1969-01-01,2,1,https://www.wikidata.org/wiki/Q747594
 wd-Q30348,revival,Dormant house,Jensen Motors,Heritage marque,79,1976-01-01,2,1,https://www.wikidata.org/wiki/Q30348
-gh-41889031,revival,Abandoned project,NewPipe,Design & craft software,79,2026-12-04,2,3,https://github.com/TeamNewPipe/NewPipe
 im-Q174310,import,Department store,Nordstrom,Department store,79,,2,3,https://nsi.guide/?id=Q174310
 im-Q17123688,import,Confectioner,Hussel Confiserie,Confectioner,79,,2,3,https://nsi.guide/?id=Q17123688
 im-Q20638837,import,Interiors,Bouclair Maison,Interiors,79,,2,3,https://nsi.guide/?id=Q20638837
@@ -70,6 +70,7 @@ im-Q105270111,import,Gelato & ice cream,Gelatissimo,Gelato & ice cream,76,,2,3,h
 gz-5230777,closing,Insolvency: administrator appointed,Green Room Investments Ltd,Hotel & country house,76,2026-10-15,3,2,https://www.thegazette.co.uk/notice/5230777
 gz-5236031,closing,Insolvency: administrator appointed,Luminary Roli Limited,"Film, music & studio kit",76,2026-10-23,3,2,https://www.thegazette.co.uk/notice/5236031
 gz-5237174,closing,Insolvency: liquidator appointed,Positana Limited,"Film, music & studio kit",76,2026-10-23,3,2,https://www.thegazette.co.uk/notice/5237174
+gz-5236705,closing,Insolvency: liquidator appointed,Mariano Carrara Limited,"Film, music & studio kit",76,2026-10-23,3,2,https://www.thegazette.co.uk/notice/5236705
 gz-5236773,closing,Insolvency: liquidator appointed,People Factor Consultants Ltd,Lab & science,76,2026-10-23,3,2,https://www.thegazette.co.uk/notice/5236773
 gz-5236076,closing,Insolvency: liquidator appointed,Osram Limited,"Film, music & studio kit",76,2026-10-23,3,2,https://www.thegazette.co.uk/notice/5236076
 gz-5236074,closing,Insolvency: liquidator appointed,Bodin And Nielsen Limited,Lab & science,76,2026-10-23,3,2,https://www.thegazette.co.uk/notice/5236074
@@ -89,8 +90,8 @@ wd-Q491565,revival,Dormant house,Albion Motors,Heritage marque,74,1951-01-01,2,1
 wd-Q746273,revival,Dormant house,Allard Motor Company,Heritage marque,74,1966-01-01,2,1,https://www.wikidata.org/wiki/Q746273
 wd-Q369821,revival,Dormant house,Ariel Motorcycles,Heritage marque,74,1970-01-01,2,1,https://www.wikidata.org/wiki/Q369821
 im-Q8846494,import,Hotel concept,Eurostars,Hotel concept,74,,2,3,https://nsi.guide/?id=Q8846494
-im-Q2802214,import,Hotel concept,Van der Valk Hotel,Hotel concept,74,,2,3,https://nsi.guide/?id=Q2802214
 im-Q116166915,import,Perfume house,Druni,Perfume house,74,,2,3,https://nsi.guide/?id=Q116166915
+im-Q2802214,import,Hotel concept,Van der Valk Hotel,Hotel concept,74,,2,3,https://nsi.guide/?id=Q2802214
 im-Q120885584,import,Jewellery,Kendra Scott,Jewellery,74,,2,3,https://nsi.guide/?id=Q120885584
 im-Q15910313,import,Jewellery,老鳳祥銀樓 Lao Feng Xiang Jewellery,Jewellery,74,,2,3,https://nsi.guide/?id=Q15910313
 im-Q4643844,import,Hotel concept,7 Days Inn (7天酒店),Hotel concept,74,,2,3,https://nsi.guide/?id=Q4643844
@@ -149,8 +150,8 @@ wd-Q1435112,revival,Dormant house,"Edwin Foden, Sons & Co.",Heritage marque,71,2
 wd-Q2335379,revival,Dormant house,Stearns,Heritage luxury house,71,1929-01-01,2,1,https://www.wikidata.org/wiki/Q2335379
 im-Q3225161,import,Tea house,Palais des Thés,Tea house,71,,2,3,https://nsi.guide/?id=Q3225161
 im-Q2399969,import,Tea house,TeeGschwendner,Tea house,71,,2,3,https://nsi.guide/?id=Q2399969
-im-Q81007929,import,Hotel concept,Sonesta ES Suites,Hotel concept,71,,2,3,https://nsi.guide/?id=Q81007929
 im-Q1725927,import,Hotel concept,Logis Hotels,Hotel concept,71,,2,3,https://nsi.guide/?id=Q1725927
+im-Q81007929,import,Hotel concept,Sonesta ES Suites,Hotel concept,71,,2,3,https://nsi.guide/?id=Q81007929
 im-Q73642490,import,Hotel concept,IntercityHotel,Hotel concept,71,,2,3,https://nsi.guide/?id=Q73642490
 im-Q108738340,import,Hotel concept,My Place Hotels,Hotel concept,71,,2,3,https://nsi.guide/?id=Q108738340
 im-Q99689169,import,Perfume house,Parfümerie Becker,Perfume house,71,,2,3,https://nsi.guide/?id=Q99689169
@@ -196,7 +197,7 @@ wd-Q652580,revival,Dormant house,Argyll Motors Ltd,Heritage marque,68,1932-01-01
 wd-Q1626052,revival,Dormant house,Squire Car Manufacturing Company,Heritage marque,68,1939-01-01,2,1,https://www.wikidata.org/wiki/Q1626052
 gh-651517185,revival,Abandoned project,MediaCrawler,Software,68,2026-12-05,2,3,https://github.com/NanmiCoder/MediaCrawler
 gh-1061041576,revival,Abandoned project,heretic,Software,68,2026-11-28,2,3,https://github.com/p-e-w/heretic
-gh-1529160,revival,Abandoned project,etherpad,Software,68,2026-12-04,2,3,https://github.com/ether/etherpad
+gh-1529160,revival,Abandoned project,etherpad,Software,68,2026-12-06,2,3,https://github.com/ether/etherpad
 gh-58774373,revival,Abandoned project,icloud_photos_downloader,Software,68,2026-12-02,2,3,https://github.com/icloud-photos-downloader/icloud_photos_downloader
 gh-240676936,revival,Abandoned project,vime,Design & craft software,68,2026-10-07,2,2,https://github.com/vime-js/vime
 im-Q86707661,import,Wine merchant,Wine Rack (Canada),Wine merchant,68,,2,3,https://nsi.guide/?id=Q86707661
@@ -208,6 +209,7 @@ gz-5232183,closing,Insolvency: liquidator appointed,Last Gasp Productions Limite
 gz-5231491,closing,Insolvency: liquidator appointed,Neurology Nw Limited,Lab & science,68,2026-10-16,3,2,https://www.thegazette.co.uk/notice/5231491
 gz-5230776,closing,Insolvency: administrator appointed,Away That Day Ltd,"Couture, tailoring & leather",68,2026-10-15,3,2,https://www.thegazette.co.uk/notice/5230776
 gz-5231354,closing,Insolvency: liquidator appointed,40G Pipelines & Facilities Limited,Lab & science,68,2026-10-15,3,2,https://www.thegazette.co.uk/notice/5231354
+gz-5230806,closing,Insolvency: liquidator appointed,Patache Bio Ltd,Lab & science,68,2026-10-15,3,2,https://www.thegazette.co.uk/notice/5230806
 gz-5236064,closing,Insolvency: liquidator appointed,Freebird Studio Ltd,"Film, music & studio kit",68,2026-10-23,3,2,https://www.thegazette.co.uk/notice/5236064
 gz-5236053,closing,Insolvency: administrator appointed,Chef Lab Ltd,Fine dining & restaurant,68,2026-10-23,3,2,https://www.thegazette.co.uk/notice/5236053
 gz-5236033,closing,Insolvency: administrator appointed,La Fabrications (South East) Limited,"Workshop, making & print",68,2026-10-23,3,2,https://www.thegazette.co.uk/notice/5236033
@@ -264,6 +266,7 @@ gz-5229210,closing,Insolvency: liquidator appointed,Lightbox Jewelry Ltd.,Jewell
 gz-5229655,closing,Insolvency: liquidator appointed,Emmjam Ltd,Lab & science,66,2026-10-13,3,2,https://www.thegazette.co.uk/notice/5229655
 gz-5235020,closing,Insolvency: liquidator appointed,Women'S Ultra Sound Centres Limited,"Film, music & studio kit",66,2026-10-22,3,2,https://www.thegazette.co.uk/notice/5235020
 gz-5234991,closing,Insolvency: administrator appointed,Hamilton-Clark Ltd,"Workshop, making & print",66,2026-10-22,3,2,https://www.thegazette.co.uk/notice/5234991
+gz-5235790,closing,Insolvency: liquidator appointed,David Wilkinson Associates Limited,"Workshop, making & print",66,2026-10-22,3,2,https://www.thegazette.co.uk/notice/5235790
 gz-5234995,closing,Insolvency: liquidator appointed,J.Hodgson(Masham)Limited,"Workshop, making & print",66,2026-10-22,3,2,https://www.thegazette.co.uk/notice/5234995
 tm-UK00000044266,revival,Dormant trade mark,Nultra,perfume & cosmetics,65,2007-04-08,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000044266
 tm-UK00000047614,revival,Dormant trade mark,CUTICURA,perfume & cosmetics,65,1997-09-23,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000047614
@@ -304,6 +307,7 @@ im-Q96246029,import,Leather goods,Vélez,Leather goods,65,,2,3,https://nsi.guide
 im-Q5553326,import,Chocolatier,Gertrude Hawk Chocolates,Chocolatier,65,,2,3,https://nsi.guide/?id=Q5553326
 gz-5229134,closing,Insolvency: administrator appointed,"
           Origin Communications Limited","Vineyard, distillery & brewery",65,2026-10-12,3,2,https://www.thegazette.co.uk/notice/5229134
+gz-5229030,closing,Insolvency: liquidator appointed,Defence Risk Management Limited,Lab & science,65,2026-10-12,3,2,https://www.thegazette.co.uk/notice/5229030
 gz-5228960,closing,Insolvency: liquidator appointed,Graegis Pharmaceuticals Limited,Lab & science,65,2026-10-12,3,2,https://www.thegazette.co.uk/notice/5228960
 gz-5228398,closing,Insolvency: liquidator appointed,Clique Ltd,"Couture, tailoring & leather",65,2026-10-12,3,2,https://www.thegazette.co.uk/notice/5228398
 gz-5234308,closing,Insolvency: administrator appointed,1882 Limited,"Workshop, making & print",65,2026-10-21,3,2,https://www.thegazette.co.uk/notice/5234308
@@ -373,6 +377,7 @@ gz-5226842,closing,Insolvency: liquidator appointed,"Starzplay Uk, Limited","Fil
 gz-5226827,closing,Insolvency: liquidator appointed,Starzplay Direct Uk Limited,"Film, music & studio kit",63,2026-10-08,3,2,https://www.thegazette.co.uk/notice/5226827
 gz-5226811,closing,Insolvency: liquidator appointed,Gyroscope Therapeutics Limited,Lab & science,63,2026-10-08,3,2,https://www.thegazette.co.uk/notice/5226811
 gz-5232423,closing,Insolvency: administrator appointed,Fmp ( West Midlands ) Limited,"Workshop, making & print",63,2026-10-19,3,2,https://www.thegazette.co.uk/notice/5232423
+gz-5232481,closing,Insolvency: liquidator appointed,Hygienic And Environmental Engineering Services Limited,"Workshop, making & print",63,2026-10-19,3,2,https://www.thegazette.co.uk/notice/5232481
 gz-5232459,closing,Insolvency: liquidator appointed,Triptank Limited,Fine dining & restaurant,63,2026-10-19,3,2,https://www.thegazette.co.uk/notice/5232459
 gz-5232447,closing,Insolvency: liquidator appointed,Westwood Meters Holdings Limited,"Workshop, making & print",63,2026-10-19,3,2,https://www.thegazette.co.uk/notice/5232447
 gz-5237745,closing,Insolvency: liquidator appointed,Central City Bakeries Limited,Fine dining & restaurant,63,2026-10-26,3,2,https://www.thegazette.co.uk/notice/5237745
@@ -397,7 +402,7 @@ tm-UK00000470833,revival,Dormant trade mark,EVERSHARP,watches & jewellery,62,199
 tm-UK00000313674,revival,Dormant trade mark,SAPAL,cutlery & blades,62,2007-06-03,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000313674
 gh-621803253,revival,Abandoned project,Flowise,Software,62,2026-08-13,2,2,https://github.com/FlowiseAI/Flowise
 gh-184520105,revival,Abandoned project,spark-joy,Design & craft software,62,2026-06-03,2,1,https://github.com/swyxio/spark-joy
-gh-956792596,revival,Abandoned project,piper1-gpl,Software,62,2026-12-03,2,3,https://github.com/OHF-Voice/piper1-gpl
+gh-956792596,revival,Abandoned project,piper1-gpl,Software,62,2026-12-05,2,3,https://github.com/OHF-Voice/piper1-gpl
 gh-106345099,revival,Abandoned project,swup,Software,62,2026-12-01,2,3,https://github.com/swup/swup
 gh-723980,revival,Abandoned project,snappy,Software,62,2026-12-03,2,3,https://github.com/KnpLabs/snappy
 ct-NCT04562870,revival,Stopped clinical trial,A Study to Evaluate Single Agent Selinexor Versus Physician's Choice in Participants With Previously Treated Myelofibrosis,Life sciences,62,2026-12-04,3,3,https://clinicaltrials.gov/study/NCT04562870
@@ -417,6 +422,7 @@ im-Q110287075,import,Café concept,YH.Tang (益禾堂),Café concept,62,,2,3,htt
 gz-5225320,closing,Insolvency: liquidator appointed,Recursion London Ltd,Lab & science,62,2026-10-07,3,2,https://www.thegazette.co.uk/notice/5225320
 gz-5225293,closing,Insolvency: liquidator appointed,Globetrekker Outdoorkit Limited,"Couture, tailoring & leather",62,2026-10-07,3,2,https://www.thegazette.co.uk/notice/5225293
 gz-5225199,closing,Insolvency: liquidator appointed,Bad Wolf (Twk) Ltd,"Film, music & studio kit",62,2026-10-07,3,2,https://www.thegazette.co.uk/notice/5225199
+gz-5225189,closing,Insolvency: liquidator appointed,Bad Wolf (Hdm3) Limited,"Film, music & studio kit",62,2026-10-07,3,2,https://www.thegazette.co.uk/notice/5225189
 nto-oaW7168667436oaW7214152822,twins,Research twins,Temporal and Spatial Patterns of Snakebite… × Persistent spatial hotspots and…,Snakebite,62,2026-09-24,3,2,https://doi.org/10.64898/2026.07.12.26357875
 tm-UK0000252745A,revival,Dormant trade mark,LYXO,perfume & cosmetics,61,2001-03-03,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK0000252745A
 tm-UK00000251390,revival,Dormant trade mark,DAREN,perfume & cosmetics,61,2001-01-12,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000251390
@@ -506,7 +512,6 @@ ct-NCT05935748,revival,Stopped clinical trial,Ph2 Study NKT2152 With Palbociclib
 ct-NCT05259631,revival,Stopped clinical trial,Inhalational (Sevoflurane) Versus Intravenous (Propofol) Sedation in Adults With a Moderate Form of ARDS,Life sciences,60,2026-11-10,3,2,https://clinicaltrials.gov/study/NCT05259631
 ct-NCT06032546,revival,Stopped clinical trial,"A Study to Assess Change in Disease Activity, Adverse Events, and How the Drug Moves Through the Body in Adult Participants Living With Human Immunodeficiency Virus (HIV) Receiving Intravenous (IV) Infusion or Subcutaneous (SC) Injection of Budigalimab and/or ABBV-382",Life sciences,60,2026-11-06,3,2,https://clinicaltrials.gov/study/NCT06032546
 ct-NCT04933916,revival,Stopped clinical trial,Study of EMB-001 as a Potential Smoking Cessation Treatment,Life sciences,60,2026-11-05,3,2,https://clinicaltrials.gov/study/NCT04933916
-ct-NCT04094298,revival,Stopped clinical trial,Use of Extended Release Triamcinolone in the Treatment of Rotator Cuff Disease,Life sciences,60,2026-11-04,3,2,https://clinicaltrials.gov/study/NCT04094298
 im-Q109628199,import,Interiors,Kid interiør,Interiors,60,,2,3,https://nsi.guide/?id=Q109628199
 im-Q6415714,import,Interiors,Kirkland's,Interiors,60,,2,3,https://nsi.guide/?id=Q6415714
 im-Q5174750,import,Interiors,World Market,Interiors,60,,2,3,https://nsi.guide/?id=Q5174750
@@ -522,6 +527,7 @@ tm-UK00000077995,revival,Dormant trade mark,CROSIER BRAND W.J.C. LONDON,perfume 
 tm-UK00000058882,revival,Dormant trade mark,BLAKEYS BOOT PROTECTORS,tailoring & fashion,59,2008-11-13,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000058882
 tm-UK00000570229,revival,Dormant trade mark,TAWLITE,cutlery & blades,59,2006-07-14,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000570229
 tm-UK00000431685,revival,Dormant trade mark,FAIRBANKS-MORSE,motoring & coachbuilding,59,2016-11-20,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000431685
+ct-NCT04094298,revival,Stopped clinical trial,Use of Extended Release Triamcinolone in the Treatment of Rotator Cuff Disease,Life sciences,59,2026-11-04,3,2,https://clinicaltrials.gov/study/NCT04094298
 ct-NCT06209736,revival,Stopped clinical trial,Safety and Efficacy Study of OMS906 in Patients With C3G and ICGN,Life sciences,59,2026-11-02,3,2,https://clinicaltrials.gov/study/NCT06209736
 ct-NCT05613088,revival,Stopped clinical trial,"A Study of MORAb-202 Versus Investigator's Choice Chemotherapy in Female Participants With Platinum-resistant High-grade Serous (HGS) Ovarian, Primary Peritoneal, or Fallopian Tube Cancer",Life sciences,59,2026-10-28,3,2,https://clinicaltrials.gov/study/NCT05613088
 im-Q1191740,import,Interiors,Depot,Interiors,59,,2,3,https://nsi.guide/?id=Q1191740
@@ -549,13 +555,14 @@ ct-NCT06006923,revival,Stopped clinical trial,Regorafenib in Combination With Pe
 ct-NCT05958199,revival,Stopped clinical trial,A Study of NPX267 for Subjects With Solid Tumors Known to Express HHLA2/B7-H7,Life sciences,58,2026-12-01,3,3,https://clinicaltrials.gov/study/NCT05958199
 ct-NCT06240728,revival,Stopped clinical trial,A Study of NPX887 for Participants With Solid Tumors Known to Express B7-H7/HHLA2,Life sciences,58,2026-12-01,3,3,https://clinicaltrials.gov/study/NCT06240728
 ct-NCT07566897,revival,Stopped clinical trial,A Phase I Study to Evaluate the Safety and Efficacy of L19IL2 in Combination With Ruxolitinib in Patients With Advanced Solid Tumors,Life sciences,58,2026-11-30,3,3,https://clinicaltrials.gov/study/NCT07566897
-ct-NCT04797286,revival,Stopped clinical trial,Sildenafil for Early Pulmonary Vascular Disease in Scleroderma,Life sciences,58,2026-11-27,3,3,https://clinicaltrials.gov/study/NCT04797286
 ct-NCT03710122,revival,Stopped clinical trial,Vancomycin for Primary Sclerosing Cholangitis,Life sciences,58,2026-10-21,3,2,https://clinicaltrials.gov/study/NCT03710122
 ct-NCT03999580,revival,Stopped clinical trial,The Vitamin D in Pediatric Crohn's Disease ( ViDiPeC-2 ),Life sciences,58,2026-10-21,3,2,https://clinicaltrials.gov/study/NCT03999580
 im-Q1480395,import,Fine food,føtex Delikatesse,Fine food,58,,2,3,https://nsi.guide/?id=Q1480395
 im-Q141037098,import,Chocolatier,Yves Thuriès,Chocolatier,58,,2,3,https://nsi.guide/?id=Q141037098
 im-Q62384749,import,Pâtisserie,Smallcakes,Pâtisserie,58,,2,3,https://nsi.guide/?id=Q62384749
+gz-5229243,closing,Insolvency: liquidator appointed,So Feed Me Limited,Fine dining & restaurant,58,2026-10-13,3,2,https://www.thegazette.co.uk/notice/5229243
 gz-5235671,closing,Insolvency: liquidator appointed,All Ceramics Limited,"Workshop, making & print",58,2026-10-22,3,2,https://www.thegazette.co.uk/notice/5235671
+gz-5235000,closing,Insolvency: liquidator appointed,12 Rounds Boxing Ltd,Gym & wellness,58,2026-10-22,3,2,https://www.thegazette.co.uk/notice/5235000
 nto-oaW7165165010ghmahadiurrehmanpixelplantdiseasedetectioncnn,twins,Research twins,Mobile Application for Automated Plant… × mahadiurrehman-pixel/plant-disease-detection-…,Spotting crop disease from a phone photo,58,2026-08-10,3,2,https://doi.org/10.55041/ijcope.v2i6.239
 tm-UK00000681899,revival,Dormant trade mark,CAVEAU & CIE,wines & spirits,57,1998-08-20,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000681899
 tm-UK00000343496,revival,Dormant trade mark,DRI-PED,leather goods,57,1996-06-19,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000343496
@@ -571,6 +578,7 @@ tm-UK00000532647,revival,Dormant trade mark,ROMAC,cutlery & blades,57,2002-06-16
 tm-UK00000529248,revival,Dormant trade mark,BORE-MATIC,cutlery & blades,57,2002-02-09,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000529248
 gh-71948498,revival,Abandoned project,localstack,Software,57,2026-03-23,2,1,https://github.com/localstack/localstack
 gh-62367558,revival,Abandoned project,hyper,Software,57,2026-11-04,2,2,https://github.com/vercel/hyper
+ct-NCT04797286,revival,Stopped clinical trial,Sildenafil for Early Pulmonary Vascular Disease in Scleroderma,Life sciences,57,2026-11-27,3,3,https://clinicaltrials.gov/study/NCT04797286
 ct-NCT06140407,revival,Stopped clinical trial,Pembrolizumab After Radiation Therapy and Chemotherapy in Limited Stage Small Cell Lung Cancer,Life sciences,57,2026-11-20,3,2,https://clinicaltrials.gov/study/NCT06140407
 ct-NCT04500665,revival,Stopped clinical trial,Anti-Inflammatory Treatment of Uremic Cardiomyopathy With Colchicine,Life sciences,57,2026-11-18,3,2,https://clinicaltrials.gov/study/NCT04500665
 ct-NCT05551273,revival,Stopped clinical trial,Study of Oral TLR8 Agonist Selgantolimod on HBsAg in Participants With Both Chronic Hepatitis B and HIV,Life sciences,57,2026-11-17,3,2,https://clinicaltrials.gov/study/NCT05551273
@@ -637,8 +645,6 @@ im-Q10521868,import,Interiors,Hemtex,Interiors,56,,2,3,https://nsi.guide/?id=Q10
 im-Q124374469,import,Pâtisserie,Theobroma,Pâtisserie,56,,2,3,https://nsi.guide/?id=Q124374469
 im-Q15934678,import,Pâtisserie,Beijing DaoXiangCun (稻香村（北京）),Pâtisserie,56,,2,3,https://nsi.guide/?id=Q15934678
 im-Q126392274,import,Pâtisserie,Sodiê Doces,Pâtisserie,56,,2,3,https://nsi.guide/?id=Q126392274
-nto-oaW7162782179oaW7207611507,twins,Research twins,Early Prediction of Sepsis-Related… × Evaluation of new biomarkers for the early…,Catching sepsis early,56,2026-08-01,3,1,https://doi.org/10.3390/jcm15114199
-nto-oaW7167610440oaW7213287216,twins,Research twins,Risk Stratification Using the Tracheostomy… × Development and exploratory external…,Catching sepsis early,56,2026-09-16,3,2,https://doi.org/10.1177/19433654261454987
 nto-ghmdzaheerjkMosquitoDetectionSystemPreventMosquitoborneDisea,twins,Research twins,mdzaheerjk/Mosquito-Detection-System-Prevent-… × Saheed7/Mosquito-Detection-System,Hearing mosquitoes,56,2026-05-05,2,1,https://github.com/mdzaheerjk/Mosquito-Detection-System-Prevent-Mosquito-borne-Diseases
 nto-oaW7160559770oaW7169724518,twins,Research twins,Urban Forest Ecosystem Approaches to… × Linking environmental indicators to heat…,Keeping cities cool in heatwaves,56,2026-07-19,3,1,https://doi.org/10.23960/jsl.v14i2.1354
 tm-UK00000010857,revival,Dormant trade mark,Potosi Silver,cutlery & blades,55,2003-02-16,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000010857
@@ -675,10 +681,14 @@ gz-5228679,closing,Insolvency: liquidator appointed,Dever Saddlery Limited,"Cout
 gz-5227206,closing,Insolvency: liquidator appointed,Simon Milling & Baking Limited,"Couture, tailoring & leather",55,2026-10-08,3,2,https://www.thegazette.co.uk/notice/5227206
 gz-5227463,closing,Insolvency: administrator appointed,Jetvine Limited,"Workshop, making & print",55,2026-10-09,3,2,https://www.thegazette.co.uk/notice/5227463
 gz-5227460,closing,Insolvency: administrator appointed,Bewliehill Limited,Fine dining & restaurant,55,2026-10-09,3,2,https://www.thegazette.co.uk/notice/5227460
+gz-5227457,closing,Insolvency: administrator appointed,J.A.Glover Limited,"Workshop, making & print",55,2026-10-09,3,2,https://www.thegazette.co.uk/notice/5227457
 gz-5228032,closing,Insolvency: liquidator appointed,"
           Poyser (Printing Works) Limited","Workshop, making & print",55,2026-10-08,3,2,https://www.thegazette.co.uk/notice/5228032
+gz-5227114,closing,Insolvency: liquidator appointed,1St Able Building & Maintenance Limited,"Workshop, making & print",55,2026-10-08,3,2,https://www.thegazette.co.uk/notice/5227114
 gz-5233267,closing,Insolvency: liquidator appointed,Belsize Ventures Ltd,Gym & wellness,55,2026-10-19,3,2,https://www.thegazette.co.uk/notice/5233267
 nto-oaW7220446656oaW7225196675,twins,Research twins,ReSCUE: Re-translation with Sentence… × From Clips to Streams: A Unified Framework…,Translating sign language,55,2026-10-12,2,2,https://doi.org/10.48550/arxiv.2610.03022
+nto-oaW7162782179oaW7207611507,twins,Research twins,Early Prediction of Sepsis-Related… × Evaluation of new biomarkers for the early…,Catching sepsis early,55,2026-08-01,3,1,https://doi.org/10.3390/jcm15114199
+nto-oaW7167610440oaW7213287216,twins,Research twins,Risk Stratification Using the Tracheostomy… × Development and exploratory external…,Catching sepsis early,55,2026-09-16,3,2,https://doi.org/10.1177/19433654261454987
 tm-UK00000196013,revival,Dormant trade mark,JOHN COPLEY & SONS SHEFFIELD,cutlery & blades,54,2008-06-17,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000196013
 tm-UK00000054467,revival,Dormant trade mark,COLINDIA,leather goods,54,1998-06-04,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000054467
 tm-UK00000474500,revival,Dormant trade mark,NIMBLEX,leather goods,54,1996-11-03,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000474500
@@ -690,7 +700,6 @@ tm-UK00000092180,revival,Dormant trade mark,Old Nash Mill Fine,leather goods,54,
 tm-UK00000057599,revival,Dormant trade mark,MYTICUTTAH,cutlery & blades,54,1998-10-12,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000057599
 gh-883252811,revival,Abandoned project,ink-kit,Software,54,2025-10-20,2,1,https://github.com/inkonchain/ink-kit
 gh-101782647,revival,Abandoned project,fairseq,Software,54,2025-09-30,2,1,https://github.com/facebookresearch/fairseq
-gh-3112748,revival,Abandoned project,games,Software,54,2025-09-13,2,1,https://github.com/leereilly/games
 gh-16607984,revival,Abandoned project,go-sqlmock,Software,54,2026-07-10,2,1,https://github.com/DATA-DOG/go-sqlmock
 gh-48780523,revival,Abandoned project,tilix,Software,54,2026-07-01,2,1,https://github.com/gnunn1/tilix
 im-Q65164356,import,Gelato & ice cream,Chiquinho Sorvetes,Gelato & ice cream,54,,2,3,https://nsi.guide/?id=Q65164356
@@ -722,6 +731,7 @@ gh-737898780,revival,Abandoned project,maybe,Software,53,2025-07-24,2,1,https://
 gh-99761907,revival,Abandoned project,react-beautiful-dnd,Software,53,2025-08-18,2,1,https://github.com/atlassian/react-beautiful-dnd
 gh-60273704,revival,Abandoned project,DeepSpeech,Software,53,2025-06-19,2,1,https://github.com/mozilla/DeepSpeech
 gh-77788381,revival,Abandoned project,lowlevelprogramming-university,Design & craft software,53,2025-03-24,2,1,https://github.com/gurugio/lowlevelprogramming-university
+gh-3112748,revival,Abandoned project,games,Software,53,2025-09-13,2,1,https://github.com/leereilly/games
 gh-585961455,revival,Abandoned project,SPlayer,Design & craft software,53,2026-06-10,2,1,https://github.com/SPlayer-Dev/SPlayer
 im-Q11188787,import,Shoemaker,ABCマート,Shoemaker,53,,2,3,https://nsi.guide/?id=Q11188787
 im-Q4081686,import,Shoemaker,Belwest,Shoemaker,53,,2,3,https://nsi.guide/?id=Q4081686
@@ -769,14 +779,13 @@ im-Q3210704,import,Bakery,La Mie Câline,Bakery,53,,2,3,https://nsi.guide/?id=Q3
 im-Q62082464,import,Bakery,Mlinar,Bakery,53,,2,3,https://nsi.guide/?id=Q62082464
 im-Q113093586,import,Bakery,Putka,Bakery,53,,2,3,https://nsi.guide/?id=Q113093586
 im-Q7304789,import,Bakery,Red Ribbon,Bakery,53,,2,3,https://nsi.guide/?id=Q7304789
-gz-5236705,closing,Insolvency: liquidator appointed,Mariano Carrara Limited,"Film, music & studio kit",53,2026-10-23,1,2,https://www.thegazette.co.uk/notice/5236705
-nto-oaW7117106853oaW7155533225,twins,Research twins,Enhancing Low-Cost Sensor Reliability for… × A temporal deep learning framework for…,Cheap air-quality sensors,53,2026-04-23,3,1,https://doi.org/10.22541/essoar.176356899.91745680/v2
 nto-oaW7160187208oaW7161748447,twins,Research twins,Digital Twin for Climate-Resilient Urban… × From data to impact: Lifecycle-oriented…,Keeping cities cool in heatwaves,53,2026-05-19,3,1,https://doi.org/10.5194/isprs-archives-xlviii-m-10-2025-155-2026
 gh-2700474,revival,Abandoned project,fastjson,Software,52,2026-07-29,2,1,https://github.com/alibaba/fastjson
 gz-5231496,closing,Insolvency: liquidator appointed,Juno Glass Limited,"Workshop, making & print",52,2026-10-16,3,2,https://www.thegazette.co.uk/notice/5231496
 gz-5231526,closing,Insolvency: liquidator appointed,Cl Transport & Logistics Limited,Gym & wellness,52,2026-10-16,3,2,https://www.thegazette.co.uk/notice/5231526
 nto-oaW7124467223oaW7125405474,twins,Research twins,Deep eutectic solvents and eutectic molten… × Stage‐Specific Roles of Deep Eutectic…,Recycling lithium-ion batteries,52,2026-01-21,3,1,https://doi.org/10.1016/j.mtener.2026.102205
 nto-oaW7139081313oaW7160699867,twins,Research twins,Sustainable lithium-ion battery recycling in… × Recycled lithium carbonate as a sustainable…,Recycling lithium-ion batteries,52,2026-05-09,3,1,https://doi.org/10.1557/s43581-026-00157-6
+nto-oaW7117106853oaW7155533225,twins,Research twins,Enhancing Low-Cost Sensor Reliability for… × A temporal deep learning framework for…,Cheap air-quality sensors,52,2026-04-23,3,1,https://doi.org/10.22541/essoar.176356899.91745680/v2
 nto-oaW7169872305oaW7204919485,twins,Research twins,Municipal wastewater surveillance reveals… × Wastewater Metagenomic Surveillance Reveals…,Antibiotic resistance in wastewater,52,2026-08-31,3,2,https://doi.org/10.64898/2026.07.19.26358431
 nto-oaW7154099005oaW7147277966,twins,Research twins,MULTISENSORY APPROACH IN QURANIC READING… × Mapping Research Trends on Metaverse-Based…,Screening for dyslexia,52,2026-04-02,3,1,https://doi.org/10.35631/ijmoe.829002
 gh-317836248,revival,Abandoned project,Clone-Wars,Software,51,2024-08-06,2,1,https://github.com/GorvGoyl/Clone-Wars
@@ -799,10 +808,11 @@ tw-1207837001-1119621731,twins,Maker twins,metbarista × Meticulous-OpenAPI-Docu
 nto-oaW7117550486oaW7133984783,twins,Research twins,Immune cell profiling supports early… × Serum HDAC3 as an early biomarker for…,Catching sepsis early,49,2026-03-05,3,1,https://doi.org/10.1186/s40364-025-00870-3
 gh-1129010,revival,Abandoned project,jQuery-File-Upload,Software,48,2026-04-08,2,1,https://github.com/blueimp/jQuery-File-Upload
 gz-5234279,closing,Insolvency: liquidator appointed,Ledgerwood Morgan (Sports Cars) Limited,Gym & wellness,48,2026-10-20,3,2,https://www.thegazette.co.uk/notice/5234279
+tw-1152252383-1161097694,twins,Maker twins,ha-integration × ha-sanremo-you,Espresso machine mods,48,2026-02-18,2,1,https://github.com/gaggimate/ha-integration
+tw-1073357285-1172268337,twins,Maker twins,loom-lang × LOOM_PROGRAMMING_LANGUAGE,Looms & weaving,48,2026-03-04,2,1,https://github.com/Tactic-Dev/loom-lang
 nto-oaW7128162339oaW7162240259,twins,Research twins,Influence of polyethylene microplastics on… × Machine Learning-Guided Electrochemical…,Detecting microplastics in water,48,2026-05-23,3,1,https://doi.org/10.1016/j.jwpe.2026.109601
 gh-60266911,revival,Abandoned project,anypixel,Design & craft software,47,2025-08-18,2,1,https://github.com/googlecreativelab/anypixel
 gz-5227488,closing,Insolvency: liquidator appointed,Hh Management Services Limited,Gym & wellness,47,2026-10-09,3,2,https://www.thegazette.co.uk/notice/5227488
-tw-1152252383-1161097694,twins,Maker twins,ha-integration × ha-sanremo-you,Espresso machine mods,47,2026-02-18,2,1,https://github.com/gaggimate/ha-integration
 gh-12820537,revival,Abandoned project,slate,Software,46,2026-02-01,2,1,https://github.com/slatedocs/slate
 gh-640317662,revival,Abandoned project,vanna,Software,46,2026-02-02,2,1,https://github.com/vanna-ai/vanna
 gh-609535399,revival,Abandoned project,NekoBoxForAndroid,Software,46,2026-02-09,2,1,https://github.com/MatsuriDayo/NekoBoxForAndroid
@@ -814,7 +824,6 @@ gh-272887007,revival,Abandoned project,ModernFlyouts,Design & craft software,45,
 gh-31810895,revival,Abandoned project,react-autosuggest,Software,45,2024-11-19,2,1,https://github.com/moroshko/react-autosuggest
 gh-259406841,revival,Abandoned project,win-vind,Design & craft software,45,2025-04-17,2,1,https://github.com/pit-ray/win-vind
 gh-119420975,revival,Abandoned project,Music-Player-GO,Design & craft software,45,2025-01-04,2,1,https://github.com/enricocid/Music-Player-GO
-gz-5230806,closing,Insolvency: liquidator appointed,Patache Bio Ltd,Lab & science,45,2026-10-15,1,2,https://www.thegazette.co.uk/notice/5230806
 nto-oaW7110929675oaW7203490230,twins,Research twins,RVLF: A Reinforcing Vision-Language… × SEN: Semantic-Enhanced Network for…,Translating sign language,45,2026-01-01,3,1,https://doi.org/10.48550/arxiv.2512.07273
 nto-oaW7124592976oaW7133232211,twins,Research twins,Convolutional neural network DenseNet in… × Explainable Deep Learning Approaches for…,Screening for dyslexia,45,2026-02-28,3,1,https://doi.org/10.11591/ijeecs.v41.i1.pp220-232
 nto-oaW7143732837oaW7161804044,twins,Research twins,Hyperlocal Seismic Soil Characteristic… × A Comprehensive Review of Advanced…,Finding landmines,45,2026-05-20,3,1,https://doi.org/10.31223/x5hn3r
@@ -824,19 +833,11 @@ gh-93565582,revival,Abandoned project,howtographql,Software,44,2024-07-03,2,1,ht
 gh-497420077,revival,Abandoned project,bevfusion,Design & craft software,44,2024-07-31,2,1,https://github.com/mit-han-lab/bevfusion
 gh-174817300,revival,Abandoned project,pandarallel,Software,44,2024-07-09,2,1,https://github.com/nalepae/pandarallel
 gh-22670215,revival,Abandoned project,Scumblr,Software,44,2020-01-10,2,1,https://github.com/Netflix-Skunkworks/Scumblr
-gz-5235790,closing,Insolvency: liquidator appointed,David Wilkinson Associates Limited,"Workshop, making & print",44,2026-10-22,1,2,https://www.thegazette.co.uk/notice/5235790
-gz-5229030,closing,Insolvency: liquidator appointed,Defence Risk Management Limited,Lab & science,43,2026-10-12,1,2,https://www.thegazette.co.uk/notice/5229030
 nto-oaW7163052625oaW7220531219,twins,Research twins,Context-Aware Hybrid Neural Models for… × Analyzing the Impact of Pretrained Language…,Language models for low-resource languages,43,2026-03-01,3,1,https://doi.org/10.1109/access.2026.3699039
 nto-oaW4417537325oaW7202276405,twins,Research twins,Sustainable recycling of spent lithium-ion… × Energy-field-assisted technologies for…,Recycling lithium-ion batteries,42,2026-01-01,3,1,https://doi.org/10.1016/j.cej.2025.172129
 nto-oaW7147105975oaW7134810722,twins,Research twins,Using large language models to generate and… × Exploiting Domain-Specific Parallel Data on…,Language models for low-resource languages,42,2026-04-16,3,1,https://doi.org/10.20935/acadai8228
 nto-oaW7224654601oaW7125480830,twins,Research twins,A Data-Quality Audit of a Public Low-Cost… × Enhancing Accuracy of Indoor Air Quality…,Cheap air-quality sensors,42,2026-01-23,3,1,https://doi.org/10.18535/ijsrm/v14i10.ec08
-gz-5232481,closing,Insolvency: liquidator appointed,Hygienic And Environmental Engineering Services Limited,"Workshop, making & print",40,2026-10-19,1,2,https://www.thegazette.co.uk/notice/5232481
-gz-5225189,closing,Insolvency: liquidator appointed,Bad Wolf (Hdm3) Limited,"Film, music & studio kit",39,2026-10-07,1,2,https://www.thegazette.co.uk/notice/5225189
 tw-987243959-1097182396,twins,Maker twins,smart-beehive-monitor × arduibeescale,Beekeeping tech,39,2025-11-15,2,1,https://github.com/deaneeth/smart-beehive-monitor
 nto-oaW7223556849oaW7133336648,twins,Research twins,Contribution to the Automatic Detection of… × Cognition-Inspired Computational Methods for…,Spotting crop disease from a phone photo,39,2026-01-19,3,1,https://doi.org/10.4236/ajps.2026.1710067
 nto-oaW4417526253oaW7118332037,twins,Research twins,Enhancing surveillance of antimicrobial… × Environmental reservoirs account for high…,Antibiotic resistance in wastewater,39,2026-01-07,3,1,https://doi.org/10.1038/s41598-025-32629-z
 gz-5224722,closing,Insolvency: winding-up order,Uk Salon Design Ltd,Gym & wellness,38,2026-10-08,3,2,https://www.thegazette.co.uk/notice/5224722
-gz-5229243,closing,Insolvency: liquidator appointed,So Feed Me Limited,Fine dining & restaurant,35,2026-10-13,1,2,https://www.thegazette.co.uk/notice/5229243
-gz-5235000,closing,Insolvency: liquidator appointed,12 Rounds Boxing Ltd,Gym & wellness,35,2026-10-22,1,2,https://www.thegazette.co.uk/notice/5235000
-gz-5227457,closing,Insolvency: administrator appointed,J.A.Glover Limited,"Workshop, making & print",32,2026-10-09,1,2,https://www.thegazette.co.uk/notice/5227457
-gz-5227114,closing,Insolvency: liquidator appointed,1St Able Building & Maintenance Limited,"Workshop, making & print",32,2026-10-08,1,2,https://www.thegazette.co.uk/notice/5227114
