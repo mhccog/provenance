@@ -27,7 +27,6 @@ gz-5238270,closing,Insolvency: liquidator appointed,Burning Girl Productions Lim
 wd-Q1825008,revival,Dormant house,Alta Car and Engineering Company,Heritage marque,80,1956-01-01,2,1,https://www.wikidata.org/wiki/Q1825008
 wd-Q1754320,revival,Dormant house,Rootes Group,Heritage marque,80,1971-01-01,2,1,https://www.wikidata.org/wiki/Q1754320
 wd-Q530099,revival,Dormant house,Wolseley Motor Company,Heritage marque,80,1975-01-01,2,1,https://www.wikidata.org/wiki/Q530099
-gh-41889031,revival,Abandoned project,NewPipe,Design & craft software,80,2026-12-17,2,3,https://github.com/TeamNewPipe/NewPipe
 im-Q7829333,import,Watches,Tourneau,Watches,80,,2,3,https://nsi.guide/?id=Q7829333
 gz-5237899,closing,Insolvency: liquidator appointed,Classic Racing Cars (Engineering) Ltd,"Classic car, coachbuilding & motorsport",80,2026-10-26,3,2,https://www.thegazette.co.uk/notice/5237899
 gz-5237643,closing,Insolvency: liquidator appointed,Everett Marine Limited,Boat & yacht builder,80,2026-10-26,3,2,https://www.thegazette.co.uk/notice/5237643
@@ -37,6 +36,7 @@ gz-5237649,closing,Insolvency: liquidator appointed,"
 gz-5237013,closing,Insolvency: liquidator appointed,A H - Biotech Limited,Lab & science,80,2026-10-26,3,2,https://www.thegazette.co.uk/notice/5237013
 wd-Q747594,revival,Dormant house,Riley Motor,Heritage marque,79,1969-01-01,2,1,https://www.wikidata.org/wiki/Q747594
 wd-Q30348,revival,Dormant house,Jensen Motors,Heritage marque,79,1976-01-01,2,1,https://www.wikidata.org/wiki/Q30348
+gh-41889031,revival,Abandoned project,NewPipe,Design & craft software,79,2026-12-19,2,3,https://github.com/TeamNewPipe/NewPipe
 im-Q174310,import,Department store,Nordstrom,Department store,79,,2,3,https://nsi.guide/?id=Q174310
 im-Q17123688,import,Confectioner,Hussel Confiserie,Confectioner,79,,2,3,https://nsi.guide/?id=Q17123688
 im-Q20638837,import,Interiors,Bouclair Maison,Interiors,79,,2,3,https://nsi.guide/?id=Q20638837
@@ -148,7 +148,6 @@ wd-Q2396914,revival,Dormant house,Swallow Sidecar Company,Heritage marque,71,195
 wd-Q2175346,revival,Dormant house,Excelsior Motor Company,Heritage marque,71,1964-01-01,2,1,https://www.wikidata.org/wiki/Q2175346
 wd-Q1188992,revival,Dormant house,Dennis Specialist Vehicles,Heritage marque,71,2004-01-01,2,1,https://www.wikidata.org/wiki/Q1188992
 wd-Q1435112,revival,Dormant house,"Edwin Foden, Sons & Co.",Heritage marque,71,2006-01-01,2,1,https://www.wikidata.org/wiki/Q1435112
-wd-Q2335379,revival,Dormant house,Stearns,Heritage luxury house,71,1929-01-01,2,1,https://www.wikidata.org/wiki/Q2335379
 im-Q3225161,import,Tea house,Palais des Thés,Tea house,71,,2,3,https://nsi.guide/?id=Q3225161
 im-Q2399969,import,Tea house,TeeGschwendner,Tea house,71,,2,3,https://nsi.guide/?id=Q2399969
 im-Q1725927,import,Hotel concept,Logis Hotels,Hotel concept,71,,2,3,https://nsi.guide/?id=Q1725927
@@ -165,8 +164,8 @@ gz-5232451,closing,Insolvency: liquidator appointed,M Harris Avionics Ltd,Lab & 
 tm-UK00000008580,revival,Dormant trade mark,J.H.HENKES' Prize-Medal,wines & spirits,70,2002-08-05,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000008580
 tm-UK00000010814,revival,Dormant trade mark,Rebello Valente,wines & spirits,70,2003-02-13,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000010814
 wd-Q1129919,revival,Dormant house,Jowett Cars,Heritage marque,70,1954-01-01,2,1,https://www.wikidata.org/wiki/Q1129919
-wd-Q1483061,revival,Dormant house,Vincent Motorcycles,Heritage marque,70,1959-01-01,2,1,https://www.wikidata.org/wiki/Q1483061
 wd-Q2602885,revival,Dormant house,Crossley Motors,Heritage marque,70,1958-01-01,2,1,https://www.wikidata.org/wiki/Q2602885
+wd-Q1483061,revival,Dormant house,Vincent Motorcycles,Heritage marque,70,1959-01-01,2,1,https://www.wikidata.org/wiki/Q1483061
 wd-Q1129941,revival,Dormant house,Alldays & Onions,Heritage marque,70,1969-01-01,2,1,https://www.wikidata.org/wiki/Q1129941
 wd-Q183040,revival,Dormant house,Carbodies Limited,Heritage marque,70,1998-01-01,2,1,https://www.wikidata.org/wiki/Q183040
 wd-Q7114554,revival,Dormant house,Owen Magnetic,Heritage luxury house,70,1922-01-01,2,1,https://www.wikidata.org/wiki/Q7114554
@@ -197,8 +196,9 @@ tm-UK00000078306,revival,Dormant trade mark,GARVEY'S SHERRY,wines & spirits,68,2
 wd-Q861183,revival,Dormant house,Wilson-Pilcher,Heritage marque,68,1904-01-01,2,1,https://www.wikidata.org/wiki/Q861183
 wd-Q652580,revival,Dormant house,Argyll Motors Ltd,Heritage marque,68,1932-01-01,2,1,https://www.wikidata.org/wiki/Q652580
 wd-Q1626052,revival,Dormant house,Squire Car Manufacturing Company,Heritage marque,68,1939-01-01,2,1,https://www.wikidata.org/wiki/Q1626052
+wd-Q22671733,revival,Dormant house,John B. Judkins Company,Heritage luxury house,68,1942-01-01,2,1,https://www.wikidata.org/wiki/Q22671733
 gh-651517185,revival,Abandoned project,MediaCrawler,Software,68,2026-12-08,2,3,https://github.com/NanmiCoder/MediaCrawler
-gh-1529160,revival,Abandoned project,etherpad,Software,68,2026-12-16,2,3,https://github.com/ether/etherpad
+gh-1529160,revival,Abandoned project,etherpad,Software,68,2026-12-20,2,3,https://github.com/ether/etherpad
 im-Q86707661,import,Wine merchant,Wine Rack (Canada),Wine merchant,68,,2,3,https://nsi.guide/?id=Q86707661
 im-Q123049012,import,Tea house,Czas na Herbatę,Tea house,68,,2,3,https://nsi.guide/?id=Q123049012
 im-Q116871133,import,Wine merchant,OKWINE,Wine merchant,68,,2,3,https://nsi.guide/?id=Q116871133
@@ -219,6 +219,7 @@ tm-UK00000238585,revival,Dormant trade mark,RUSSWIN,cutlery & blades,67,1999-06-
 tm-UK00000250801,revival,Dormant trade mark,KANDEM,cutlery & blades,67,2000-12-18,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000250801
 tm-UK00000052350,revival,Dormant trade mark,ELGIN WHISKY. John Lukey & Sons,wines & spirits,67,1998-03-25,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000052350
 tm-UK00000262797,revival,Dormant trade mark,SABEN,watches & jewellery,67,2002-04-15,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000262797
+wd-Q2269576,revival,Dormant house,Advance Motor Manufacturing Company,Heritage marque,67,1912-01-01,2,1,https://www.wikidata.org/wiki/Q2269576
 wd-Q319525,revival,Dormant house,Aberdonia Cars,Heritage marque,67,1915-01-01,2,1,https://www.wikidata.org/wiki/Q319525
 wd-Q2668035,revival,Dormant house,Bat Motor Manufacturing Co.,Heritage marque,67,1926-01-01,2,1,https://www.wikidata.org/wiki/Q2668035
 wd-Q723339,revival,Dormant house,"Ascot Motor & Manufacturing Company, Limited",Heritage marque,67,1930-01-01,2,1,https://www.wikidata.org/wiki/Q723339
@@ -230,7 +231,6 @@ wd-Q860694,revival,Dormant house,Maudslay Motor Company,Heritage marque,67,1954-
 wd-Q1141975,revival,Dormant house,The Scott Motorcycle Company,Heritage marque,67,1969-01-01,2,1,https://www.wikidata.org/wiki/Q1141975
 wd-Q811358,revival,Dormant house,Baughan,Heritage marque,67,2003-01-01,2,1,https://www.wikidata.org/wiki/Q811358
 wd-Q7058270,revival,Dormant house,Northern Counties Motor and Engineering Company,Heritage marque,67,2005-01-01,2,1,https://www.wikidata.org/wiki/Q7058270
-wd-Q2269576,revival,Dormant house,Advance Motor Manufacturing Company,Heritage marque,67,1912-01-01,2,1,https://www.wikidata.org/wiki/Q2269576
 gh-1061041576,revival,Abandoned project,heretic,Software,67,2026-11-28,2,2,https://github.com/p-e-w/heretic
 gh-240676936,revival,Abandoned project,vime,Design & craft software,67,2026-10-07,2,2,https://github.com/vime-js/vime
 im-Q8355805,import,Restaurant concept,100 Montaditos,Restaurant concept,67,,2,3,https://nsi.guide/?id=Q8355805
@@ -247,8 +247,8 @@ tm-UK00000096980,revival,Dormant trade mark,THE ABINGDON KING DICK,motoring & co
 tm-UK00000011491,revival,Dormant trade mark,LEMON HART'S RUM,wines & spirits,66,2013-03-29,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000011491
 wd-Q2511965,revival,Dormant house,Bradbury Motor Cycles,Heritage marque,66,1924-01-01,2,1,https://www.wikidata.org/wiki/Q2511965
 wd-Q2953189,revival,Dormant house,Williamson Flat Twin,Heritage marque,66,1920-01-01,2,1,https://www.wikidata.org/wiki/Q2953189
-wd-Q1268132,revival,Dormant house,Duzmo Motorcycles,Heritage marque,66,1923-01-01,2,1,https://www.wikidata.org/wiki/Q1268132
 wd-Q250474,revival,Dormant house,Straker-Squire,Heritage marque,66,1927-01-01,2,1,https://www.wikidata.org/wiki/Q250474
+wd-Q1268132,revival,Dormant house,Duzmo Motorcycles,Heritage marque,66,1923-01-01,2,1,https://www.wikidata.org/wiki/Q1268132
 wd-Q1129939,revival,Dormant house,Swift Motor Company,Heritage marque,66,1931-01-01,2,1,https://www.wikidata.org/wiki/Q1129939
 wd-Q880770,revival,Dormant house,Blackburne,Heritage marque,66,1937-01-01,2,1,https://www.wikidata.org/wiki/Q880770
 wd-Q1266487,revival,Dormant house,Duple Coachbuilders,Heritage marque,66,1989-01-01,2,1,https://www.wikidata.org/wiki/Q1266487
@@ -287,10 +287,8 @@ wd-Q1922880,revival,Dormant house,McEvoy Motorcycles,Heritage marque,65,1929-01-
 wd-Q7105756,revival,Dormant house,Osborn Engineering Company,Heritage marque,65,1954-01-01,2,1,https://www.wikidata.org/wiki/Q7105756
 wd-Q15262471,revival,Dormant house,Norman Cycles,Heritage marque,65,1961-01-01,2,1,https://www.wikidata.org/wiki/Q15262471
 wd-Q5323382,revival,Dormant house,EMC Motorcycles,Heritage marque,65,1977-01-01,2,1,https://www.wikidata.org/wiki/Q5323382
-gh-1073433866,revival,Abandoned project,openscreen,Software,65,2026-10-17,2,2,https://github.com/siddharthvaddem/openscreen
-ct-NCT06608472,revival,Stopped clinical trial,Fixed-dose Combination of an Angiotensin Receptor Blocker and Thiazide Diuretic for Essential Hypertension,Life sciences,65,2026-12-04,3,3,https://clinicaltrials.gov/study/NCT06608472
+ct-NCT06608472,revival,Stopped clinical trial,Fixed-dose Combination of an Angiotensin Receptor Blocker and Thiazide Diuretic for Essential Hypertension,Life sciences,65,2026-12-04,3,2,https://clinicaltrials.gov/study/NCT06608472
 ct-NCT07318350,revival,Stopped clinical trial,Study of Formoterol 6 mcg/Fluticasone 125 mcg by Eurofarma Laboratórios S.A. Versus Alenia® 6 mcg/200 mcg in Patients With Asthma (FORASMA),Life sciences,65,2026-12-01,3,2,https://clinicaltrials.gov/study/NCT07318350
-ct-NCT05654870,revival,Stopped clinical trial,"Study to Evaluate the Efficacy, Safety, and Tolerability of Valbenazine as an Adjunctive Treatment for Schizophrenia",Life sciences,65,2026-11-27,3,2,https://clinicaltrials.gov/study/NCT05654870
 im-Q623133,import,Department store,El Corte Inglés,Department store,65,,2,3,https://nsi.guide/?id=Q623133
 im-Q95722097,import,Café concept,Tealive,Café concept,65,,2,3,https://nsi.guide/?id=Q95722097
 im-Q101500324,import,Café concept,Good me (古茗),Café concept,65,,2,3,https://nsi.guide/?id=Q101500324
@@ -331,8 +329,10 @@ wd-Q1276760,revival,Dormant house,Eagle Engineering,Heritage marque,64,1907-01-0
 wd-Q7727884,revival,Dormant house,The Coventry Motor Company,Heritage marque,64,1903-01-01,2,1,https://www.wikidata.org/wiki/Q7727884
 wd-Q2595883,revival,Dormant house,Wyvern Light Car,Heritage marque,64,1914-01-01,2,1,https://www.wikidata.org/wiki/Q2595883
 wd-Q1811462,revival,Dormant house,Lecoy,Heritage marque,64,1922-01-01,2,1,https://www.wikidata.org/wiki/Q1811462
-wd-Q5486358,revival,Dormant house,Frank E. Baker Motorcycles Ltd,Heritage marque,64,1930-01-01,2,1,https://www.wikidata.org/wiki/Q5486358
 wd-Q818212,revival,Dormant house,Bentall vehicles,Heritage marque,64,1984-01-01,2,1,https://www.wikidata.org/wiki/Q818212
+wd-Q5486358,revival,Dormant house,Frank E. Baker Motorcycles Ltd,Heritage marque,64,1930-01-01,2,1,https://www.wikidata.org/wiki/Q5486358
+gh-1073433866,revival,Abandoned project,openscreen,Software,64,2026-10-17,2,2,https://github.com/siddharthvaddem/openscreen
+ct-NCT05654870,revival,Stopped clinical trial,"Study to Evaluate the Efficacy, Safety, and Tolerability of Valbenazine as an Adjunctive Treatment for Schizophrenia",Life sciences,64,2026-11-27,3,2,https://clinicaltrials.gov/study/NCT05654870
 im-Q17022490,import,Restaurant concept,Montana's,Restaurant concept,64,,2,3,https://nsi.guide/?id=Q17022490
 im-Q18463851,import,Accessories,Chilli Beans,Accessories,64,,2,3,https://nsi.guide/?id=Q18463851
 im-Q4967623,import,Accessories,Brighton Collectibles,Accessories,64,,2,3,https://nsi.guide/?id=Q4967623
@@ -354,10 +354,9 @@ tm-UK00000426705,revival,Dormant trade mark,TADANAC,watches & jewellery,63,2006-
 tm-UK00000428480,revival,Dormant trade mark,RONETTE,watches & jewellery,63,2006-08-03,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000428480
 wd-Q6451755,revival,Dormant house,Kyma,Heritage marque,63,1905-01-01,2,1,https://www.wikidata.org/wiki/Q6451755
 wd-Q1791936,revival,Dormant house,Warren-Lambert,Heritage marque,63,1922-01-01,2,1,https://www.wikidata.org/wiki/Q1791936
+wd-Q7682477,revival,Dormant house,Tandon Motorcycles,Heritage marque,63,1959-01-01,2,1,https://www.wikidata.org/wiki/Q7682477
 wd-Q16830832,revival,Dormant house,Certus Gearless Company,Heritage marque,63,1908-01-01,2,1,https://www.wikidata.org/wiki/Q16830832
 wd-Q7123034,revival,Dormant house,Packman & Poppe Motorcycles,Heritage marque,63,1930-01-01,2,1,https://www.wikidata.org/wiki/Q7123034
-wd-Q7682477,revival,Dormant house,Tandon Motorcycles,Heritage marque,63,1959-01-01,2,1,https://www.wikidata.org/wiki/Q7682477
-gh-64677873,revival,Abandoned project,Bulk-Crap-Uninstaller,Software,63,2026-09-07,2,2,https://github.com/BCUninstaller/Bulk-Crap-Uninstaller
 im-Q30966576,import,Pâtisserie,Vatsak,Pâtisserie,63,,2,3,https://nsi.guide/?id=Q30966576
 im-Q115401664,import,Fashion,Goldenpoint,Fashion,63,,2,3,https://nsi.guide/?id=Q115401664
 im-Q7828084,import,Spirits & wine,Total Wine,Spirits & wine,63,,2,3,https://nsi.guide/?id=Q7828084
@@ -396,14 +395,14 @@ tm-UK00000445750,revival,Dormant trade mark,CHAINCRAFT,watches & jewellery,62,20
 tm-UK00000469922,revival,Dormant trade mark,NERON-BILUX,cutlery & blades,62,1996-05-19,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000469922
 tm-UK00000470833,revival,Dormant trade mark,EVERSHARP,watches & jewellery,62,1996-06-23,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000470833
 tm-UK00000313674,revival,Dormant trade mark,SAPAL,cutlery & blades,62,2007-06-03,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000313674
+gh-64677873,revival,Abandoned project,Bulk-Crap-Uninstaller,Software,62,2026-09-07,2,2,https://github.com/BCUninstaller/Bulk-Crap-Uninstaller
 gh-184520105,revival,Abandoned project,spark-joy,Design & craft software,62,2026-06-03,2,1,https://github.com/swyxio/spark-joy
-gh-956792596,revival,Abandoned project,piper1-gpl,Software,62,2026-12-15,2,3,https://github.com/OHF-Voice/piper1-gpl
-gh-560236194,revival,Abandoned project,zoraxy,Software,62,2026-12-15,2,3,https://github.com/tobychui/zoraxy
+gh-956792596,revival,Abandoned project,piper1-gpl,Software,62,2026-12-19,2,3,https://github.com/OHF-Voice/piper1-gpl
+gh-560236194,revival,Abandoned project,zoraxy,Software,62,2026-12-19,2,3,https://github.com/tobychui/zoraxy
 gh-723980,revival,Abandoned project,snappy,Software,62,2026-12-17,2,3,https://github.com/KnpLabs/snappy
+ct-NCT05893537,revival,Stopped clinical trial,Study to Evaluate the Efficacy and Safety of Oral CT1812 in Participants With Geographic Atrophy (GA) Secondary to Dry Age-Related Macular Degeneration (AMD).,Life sciences,62,2026-12-18,3,3,https://clinicaltrials.gov/study/NCT05893537
 ct-NCT03953170,revival,Stopped clinical trial,Pilot Study to Investigate the Effect of Teduglutide on Temporary Ileostomy Function and Complications,Life sciences,62,2026-12-15,3,3,https://clinicaltrials.gov/study/NCT03953170
 ct-NCT04094298,revival,Stopped clinical trial,Use of Extended Release Triamcinolone in the Treatment of Rotator Cuff Disease,Life sciences,62,2026-12-14,3,3,https://clinicaltrials.gov/study/NCT04094298
-ct-NCT03149549,revival,Stopped clinical trial,PROCLAIM-CX-2009: A Trial to Find Safe and Active Doses of an Investigational Drug CX-2009 for Patients With Selected Solid Tumors,Life sciences,62,2026-12-10,3,3,https://clinicaltrials.gov/study/NCT03149549
-ct-NCT05740007,revival,Stopped clinical trial,A Phase 2 Study of IW-3300 for the Treatment of Bladder Pain in Subjects With Interstitial Cystitis/Bladder Pain Syndrome,Life sciences,62,2026-12-09,3,3,https://clinicaltrials.gov/study/NCT05740007
 im-Q7985852,import,Boats,West Marine,Boats,62,,2,3,https://nsi.guide/?id=Q7985852
 im-Q116377563,import,Spirits & wine,Tops at Spar,Spirits & wine,62,,2,3,https://nsi.guide/?id=Q116377563
 im-Q60964499,import,Beauty,Beauty Success,Beauty,62,,2,3,https://nsi.guide/?id=Q60964499
@@ -415,7 +414,6 @@ gz-5225293,closing,Insolvency: liquidator appointed,Globetrekker Outdoorkit Limi
 gz-5225199,closing,Insolvency: liquidator appointed,Bad Wolf (Twk) Ltd,"Film, music & studio kit",62,2026-10-07,3,2,https://www.thegazette.co.uk/notice/5225199
 gz-5225189,closing,Insolvency: liquidator appointed,Bad Wolf (Hdm3) Limited,"Film, music & studio kit",62,2026-10-07,3,2,https://www.thegazette.co.uk/notice/5225189
 tw-1439161577-1403486067,twins,Maker twins,zigzag × heatstitch,Embroidery machines,62,2026-10-30,2,2,https://github.com/simpsoka/zigzag
-nto-ghshayak98AGROVATORSghzen256AgroScan,twins,Research twins,shayak-98/AGRO-VATORS × zen256/AgroScan,Spotting crop disease from a phone photo,62,2026-09-10,2,2,https://github.com/shayak-98/AGRO-VATORS
 nto-oaW7202286714oaW7203715230,twins,Research twins,Low-Cost Sensor-Based Spatial Screening of… × SHORT-TERM MONITORING OF INDOOR FORMALDEHYDE…,Cheap air-quality sensors,62,2026-08-31,3,2,https://doi.org/10.3390/atmos17080780
 tm-UK0000252745A,revival,Dormant trade mark,LYXO,perfume & cosmetics,61,2001-03-03,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK0000252745A
 tm-UK00000251390,revival,Dormant trade mark,DAREN,perfume & cosmetics,61,2001-01-12,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000251390
@@ -457,24 +455,20 @@ gh-621803253,revival,Abandoned project,Flowise,Software,61,2026-08-13,2,1,https:
 gh-42332863,revival,Abandoned project,filebrowser,Software,61,2026-07-31,2,1,https://github.com/filebrowser/filebrowser
 gh-106345099,revival,Abandoned project,swup,Software,61,2026-12-01,2,2,https://github.com/swup/swup
 gh-131385080,revival,Abandoned project,nextron,Software,61,2026-12-06,2,3,https://github.com/saltyshiomix/nextron
+ct-NCT03149549,revival,Stopped clinical trial,PROCLAIM-CX-2009: A Trial to Find Safe and Active Doses of an Investigational Drug CX-2009 for Patients With Selected Solid Tumors,Life sciences,61,2026-12-10,3,3,https://clinicaltrials.gov/study/NCT03149549
+ct-NCT05740007,revival,Stopped clinical trial,A Phase 2 Study of IW-3300 for the Treatment of Bladder Pain in Subjects With Interstitial Cystitis/Bladder Pain Syndrome,Life sciences,61,2026-12-09,3,3,https://clinicaltrials.gov/study/NCT05740007
 ct-NCT05268289,revival,Stopped clinical trial,"Study of Efficacy and Safety of LNP023 in Participants With Active Lupus Nephritis Class III-IV, +/- V",Life sciences,61,2026-12-07,3,3,https://clinicaltrials.gov/study/NCT05268289
-ct-NCT04562870,revival,Stopped clinical trial,A Study to Evaluate Single Agent Selinexor Versus Physician's Choice in Participants With Previously Treated Myelofibrosis,Life sciences,61,2026-12-04,3,3,https://clinicaltrials.gov/study/NCT04562870
-ct-NCT04191135,revival,Stopped clinical trial,Study of Olaparib Plus Pembrolizumab Versus Chemotherapy Plus Pembrolizumab After Induction With First-Line Chemotherapy Plus Pembrolizumab in Triple Negative Breast Cancer (TNBC) (MK-7339-009/KEYLYNK-009),Life sciences,61,2026-12-03,3,3,https://clinicaltrials.gov/study/NCT04191135
-ct-NCT04157985,revival,Stopped clinical trial,Evaluating Length of Treatment With PD-1/PD-L1 Inhibitor in Advanced Solid Tumors,Life sciences,61,2026-12-03,3,3,https://clinicaltrials.gov/study/NCT04157985
+ct-NCT04562870,revival,Stopped clinical trial,A Study to Evaluate Single Agent Selinexor Versus Physician's Choice in Participants With Previously Treated Myelofibrosis,Life sciences,61,2026-12-04,3,2,https://clinicaltrials.gov/study/NCT04562870
+ct-NCT04191135,revival,Stopped clinical trial,Study of Olaparib Plus Pembrolizumab Versus Chemotherapy Plus Pembrolizumab After Induction With First-Line Chemotherapy Plus Pembrolizumab in Triple Negative Breast Cancer (TNBC) (MK-7339-009/KEYLYNK-009),Life sciences,61,2026-12-03,3,2,https://clinicaltrials.gov/study/NCT04191135
+ct-NCT04157985,revival,Stopped clinical trial,Evaluating Length of Treatment With PD-1/PD-L1 Inhibitor in Advanced Solid Tumors,Life sciences,61,2026-12-03,3,2,https://clinicaltrials.gov/study/NCT04157985
 ct-NCT05661955,revival,Stopped clinical trial,"A Study to Investigate the Antitumor Activity, Safety, Tolerability, and Pharmacokinetics of BGB-A445 in Combination With Tislelizumab in Participants With Select Advanced Solid Tumors.",Life sciences,61,2026-11-30,3,2,https://clinicaltrials.gov/study/NCT05661955
-ct-NCT06940570,revival,Stopped clinical trial,Methadone as an Alternative Treatment for Children Underdoing HSCT,Life sciences,61,2026-11-27,3,2,https://clinicaltrials.gov/study/NCT06940570
-ct-NCT01610440,revival,Stopped clinical trial,Safety and Efficacy of Umbilical Cord Mesenchymal Stem Cell Therapy for Patients With Duchenne Muscular Dystrophy,Life sciences,61,2026-11-27,3,2,https://clinicaltrials.gov/study/NCT01610440
-ct-NCT01364246,revival,Stopped clinical trial,Safety and Efficacy of Umbilical Cord Mesenchymal Stem Cell Therapy for Patients With Progressive Multiple Sclerosis and Neuromyelitis Optica,Life sciences,61,2026-11-27,3,2,https://clinicaltrials.gov/study/NCT01364246
-ct-NCT01360164,revival,Stopped clinical trial,Safety and Efficacy of Umbilical Cord Mesenchymal Stem Cell Therapy for Patients With Hereditary Ataxia,Life sciences,61,2026-11-27,3,2,https://clinicaltrials.gov/study/NCT01360164
 im-Q28035409,import,Bags & leather,Carpisa,Bags & leather,61,,2,3,https://nsi.guide/?id=Q28035409
 im-Q113232449,import,Pâtisserie,Cukiernia Sowa,Pâtisserie,61,,2,3,https://nsi.guide/?id=Q113232449
 im-Q813782,import,Homeware,Bed Bath & Beyond (North America),Homeware,61,,2,3,https://nsi.guide/?id=Q813782
 im-Q101113141,import,Beauty,Primor,Beauty,61,,2,3,https://nsi.guide/?id=Q101113141
 gz-5231291,closing,Insolvency: winding-up order,Knightsward Farm Limited,Equestrian & rural,61,2026-10-17,3,2,https://www.thegazette.co.uk/notice/5231291
 gz-5235471,closing,Insolvency: winding-up order,Mjhm Engineering Ltd,"Workshop, making & print",61,2026-10-24,3,2,https://www.thegazette.co.uk/notice/5235471
-tw-1389784458-1298185392,twins,Maker twins,expensivo × sweep-split-keyboard,Mechanical keyboards (boutique),61,2026-09-26,2,2,https://github.com/tompi/expensivo
-nto-oaW7236413915oaW7236303604,twins,Research twins,Comparative Analysis of Machine Learning… × Data-driven modeling of multi-step river…,Early warning for floods,61,2026-11-19,3,2,https://doi.org/10.37936/ecti-eec.2027251.262931
-nto-oaW7168667436oaW7214152822,twins,Research twins,Temporal and Spatial Patterns of Snakebite… × Persistent spatial hotspots and…,Snakebite,61,2026-09-24,3,2,https://doi.org/10.64898/2026.07.12.26357875
+nto-ghshayak98AGROVATORSghzen256AgroScan,twins,Research twins,shayak-98/AGRO-VATORS × zen256/AgroScan,Spotting crop disease from a phone photo,61,2026-09-10,2,2,https://github.com/shayak-98/AGRO-VATORS
 tm-UK00000227208,revival,Dormant trade mark,REXINE,leather goods,60,2007-11-17,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000227208
 tm-UK00000306309,revival,Dormant trade mark,RINSO,perfume & cosmetics,60,2016-09-19,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000306309
 tm-UK00000307422,revival,Dormant trade mark,BITUROS,perfume & cosmetics,60,2006-10-28,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000307422
@@ -503,12 +497,15 @@ tm-UK00000563333,revival,Dormant trade mark,BRAVINGTONS RENOWN,watches & jewelle
 tm-UK00000386702,revival,Dormant trade mark,WEFCO,motoring & coachbuilding,60,2002-12-10,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000386702
 tm-UK0000228068B,revival,Dormant trade mark,RENNEF,motoring & coachbuilding,60,1998-01-05,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK0000228068B
 gh-268786553,revival,Abandoned project,Discord-MusicBot,Design & craft software,60,2026-04-23,2,1,https://github.com/ItzSudhan/Discord-MusicBot
+ct-NCT06940570,revival,Stopped clinical trial,Methadone as an Alternative Treatment for Children Underdoing HSCT,Life sciences,60,2026-11-27,3,2,https://clinicaltrials.gov/study/NCT06940570
+ct-NCT01364246,revival,Stopped clinical trial,Safety and Efficacy of Umbilical Cord Mesenchymal Stem Cell Therapy for Patients With Progressive Multiple Sclerosis and Neuromyelitis Optica,Life sciences,60,2026-11-27,3,2,https://clinicaltrials.gov/study/NCT01364246
+ct-NCT01610440,revival,Stopped clinical trial,Safety and Efficacy of Umbilical Cord Mesenchymal Stem Cell Therapy for Patients With Duchenne Muscular Dystrophy,Life sciences,60,2026-11-27,3,2,https://clinicaltrials.gov/study/NCT01610440
+ct-NCT01360164,revival,Stopped clinical trial,Safety and Efficacy of Umbilical Cord Mesenchymal Stem Cell Therapy for Patients With Hereditary Ataxia,Life sciences,60,2026-11-27,3,2,https://clinicaltrials.gov/study/NCT01360164
 ct-NCT07952802,revival,Stopped clinical trial,Modulated Electro-hyperthermia With Gemcitabine and Nab-paclitaxel for Pancreatic Cancer,Life sciences,60,2026-11-23,3,2,https://clinicaltrials.gov/study/NCT07952802
-ct-NCT07222189,revival,Stopped clinical trial,"A Study to Investigate the Long-term Safety, Tolerability and Efficacy of Balinatunfib in Participants With Crohn's Disease or Ulcerative Colitis (SPECIFI-IBD-LTS)",Life sciences,60,2026-11-20,3,2,https://clinicaltrials.gov/study/NCT07222189
 ct-NCT06867094,revival,Stopped clinical trial,A Study to Investigate Efficacy and Safety of SAR441566 in Patients With Ulcerative Colitis,Life sciences,60,2026-11-20,3,2,https://clinicaltrials.gov/study/NCT06867094
 ct-NCT06404775,revival,Stopped clinical trial,External Mastalgia-oil Versus Oral Tamoxifen in Premenopausal Women With Severe Mastalgia,Life sciences,60,2026-11-20,3,2,https://clinicaltrials.gov/study/NCT06404775
+ct-NCT07222189,revival,Stopped clinical trial,"A Study to Investigate the Long-term Safety, Tolerability and Efficacy of Balinatunfib in Participants With Crohn's Disease or Ulcerative Colitis (SPECIFI-IBD-LTS)",Life sciences,60,2026-11-20,3,2,https://clinicaltrials.gov/study/NCT07222189
 ct-NCT05655299,revival,Stopped clinical trial,VTX958 Versus Placebo for the Treatment of Moderate to Severe Psoriasis,Life sciences,60,2026-11-19,3,2,https://clinicaltrials.gov/study/NCT05655299
-ct-NCT04428151,revival,Stopped clinical trial,Lenvatinib (E7080/MK-7902) in Combination With Pembrolizumab (MK-3475) vs. Standard Chemotherapy and Lenvatinib Monotherapy in Participants With Recurrent/Metastatic Head and Neck Squamous Cell Carcinoma That Progressed After Platinum Therapy and Immunotherapy (MK-7902-009/E7080-G000-228/LEAP-009),Life sciences,60,2026-11-18,3,2,https://clinicaltrials.gov/study/NCT04428151
 im-Q109628199,import,Interiors,Kid interiør,Interiors,60,,2,3,https://nsi.guide/?id=Q109628199
 im-Q6415714,import,Interiors,Kirkland's,Interiors,60,,2,3,https://nsi.guide/?id=Q6415714
 im-Q5174750,import,Interiors,World Market,Interiors,60,,2,3,https://nsi.guide/?id=Q5174750
@@ -518,23 +515,26 @@ im-Q4394330,import,Beauty,Rive Gauche (Рив Гош),Beauty,60,,2,3,https://nsi
 gz-5232796,closing,Insolvency: administrator appointed,Stephan (Uk) Limited,"Workshop, making & print",60,2026-10-16,3,2,https://www.thegazette.co.uk/notice/5232796
 gz-5231389,closing,Insolvency: liquidator appointed,Strathdevon Limited,Fine dining & restaurant,60,2026-10-16,3,2,https://www.thegazette.co.uk/notice/5231389
 gz-5231502,closing,Insolvency: liquidator appointed,Kemvyl Limited,"Workshop, making & print",60,2026-10-16,3,2,https://www.thegazette.co.uk/notice/5231502
+tw-1389784458-1298185392,twins,Maker twins,expensivo × sweep-split-keyboard,Mechanical keyboards (boutique),60,2026-09-26,2,2,https://github.com/tompi/expensivo
+nto-oaW7236413915oaW7236303604,twins,Research twins,Comparative Analysis of Machine Learning… × Data-driven modeling of multi-step river…,Early warning for floods,60,2026-11-19,3,2,https://doi.org/10.37936/ecti-eec.2027251.262931
 nto-oaW7167586000oaW7204816173,twins,Research twins,Beyond recognition: advancing early… × Development and validation of an explainable…,Catching sepsis early,60,2026-08-31,3,2,https://doi.org/10.1038/s41390-026-05291-y
+nto-oaW7168667436oaW7214152822,twins,Research twins,Temporal and Spatial Patterns of Snakebite… × Persistent spatial hotspots and…,Snakebite,60,2026-09-24,3,2,https://doi.org/10.64898/2026.07.12.26357875
 tm-UK00000077995,revival,Dormant trade mark,CROSIER BRAND W.J.C. LONDON,perfume & cosmetics,59,2000-07-05,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000077995
 tm-UK00000058882,revival,Dormant trade mark,BLAKEYS BOOT PROTECTORS,tailoring & fashion,59,2008-11-13,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000058882
 tm-UK00000570229,revival,Dormant trade mark,TAWLITE,cutlery & blades,59,2006-07-14,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000570229
 tm-UK00000431685,revival,Dormant trade mark,FAIRBANKS-MORSE,motoring & coachbuilding,59,2016-11-20,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000431685
 gh-91012013,revival,Abandoned project,YapAnimator,Design & craft software,59,2026-03-07,2,1,https://github.com/yapstudios/YapAnimator
+ct-NCT04428151,revival,Stopped clinical trial,Lenvatinib (E7080/MK-7902) in Combination With Pembrolizumab (MK-3475) vs. Standard Chemotherapy and Lenvatinib Monotherapy in Participants With Recurrent/Metastatic Head and Neck Squamous Cell Carcinoma That Progressed After Platinum Therapy and Immunotherapy (MK-7902-009/E7080-G000-228/LEAP-009),Life sciences,59,2026-11-18,3,2,https://clinicaltrials.gov/study/NCT04428151
 ct-NCT02625961,revival,Stopped clinical trial,Study of Pembrolizumab (MK-3475) and Pembrolizumab With Other Investigational Agents in Participants With High Risk Non-muscle Invasive Bladder Cancer (MK-3475-057/KEYNOTE-057),Life sciences,59,2026-11-13,3,2,https://clinicaltrials.gov/study/NCT02625961
 ct-NCT02709031,revival,Stopped clinical trial,Cicletanine in Hypertension With Diabetes: Added Magnesium Preserves Potassium and Sodium,Life sciences,59,2026-11-13,3,2,https://clinicaltrials.gov/study/NCT02709031
 ct-NCT06723171,revival,Stopped clinical trial,Evaluation of Safety and Efficacy of IRX4204 in Mild to Moderate Plaque Psoriasis,Life sciences,59,2026-11-12,3,2,https://clinicaltrials.gov/study/NCT06723171
 ct-NCT05935748,revival,Stopped clinical trial,Ph2 Study NKT2152 With Palbociclib & Sasanlimab in Subjects With Advanced Clear Cell Renal Cell Carcinoma (ccRcc),Life sciences,59,2026-11-12,3,2,https://clinicaltrials.gov/study/NCT05935748
-ct-NCT05259631,revival,Stopped clinical trial,Inhalational (Sevoflurane) Versus Intravenous (Propofol) Sedation in Adults With a Moderate Form of ARDS,Life sciences,59,2026-11-10,3,2,https://clinicaltrials.gov/study/NCT05259631
 im-Q1191740,import,Interiors,Depot,Interiors,59,,2,3,https://nsi.guide/?id=Q1191740
 im-Q5439846,import,Pâtisserie,MultiVlaai,Pâtisserie,59,,2,3,https://nsi.guide/?id=Q5439846
 im-Q7073219,import,Perfume house,O Boticário,Perfume house,59,,2,3,https://nsi.guide/?id=Q7073219
 gz-5237222,closing,Insolvency: liquidator appointed,Norton Stainless Engineering Limited,"Workshop, making & print",59,2026-10-23,3,2,https://www.thegazette.co.uk/notice/5237222
 gz-5236117,closing,Insolvency: liquidator appointed,Kutz Amc Limited,Gym & wellness,59,2026-10-23,3,2,https://www.thegazette.co.uk/notice/5236117
-nto-oaW7210289214oaW7212118464,twins,Research twins,Identifying and connecting green space… × Determining Cooling Green Space Planning…,Keeping cities cool in heatwaves,59,2026-09-10,3,2,https://doi.org/10.1016/j.scs.2026.107892
+tw-1248840199-1400857879,twins,Maker twins,crema × decent-sync,Espresso machine mods,59,2026-10-02,2,2,https://github.com/geota/crema
 tm-UK0000297803A,revival,Dormant trade mark,POLYWOG,leather goods,58,2005-11-07,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK0000297803A
 tm-UK00000454432,revival,Dormant trade mark,MAUDSLAY,motoring & coachbuilding,58,2004-12-11,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000454432
 tm-UK00000052897,revival,Dormant trade mark,PHOSPHOR BRONZE COMPANY LIMITED,cutlery & blades,58,1998-04-10,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000052897
@@ -547,12 +547,11 @@ tm-UK00000486754,revival,Dormant trade mark,PRESTALL,motoring & coachbuilding,58
 tm-UK00000491363,revival,Dormant trade mark,VAUMOL,motoring & coachbuilding,58,1998-05-11,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000491363
 tm-UK00000497531,revival,Dormant trade mark,DRESCOL,cutlery & blades,58,1998-11-28,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000497531
 wd-Q3049818,revival,Dormant house,The Hotel Collection,Heritage luxury house,58,2015-01-01,2,1,https://www.wikidata.org/wiki/Q3049818
-gh-29261473,revival,Abandoned project,minio,Software,58,2026-04-24,2,1,https://github.com/minio/minio
-ct-NCT06747676,revival,Stopped clinical trial,GRAViceptive NEGlect Treatment in Acute Stroke Using Targeted Cranial ELECTrotherapy,Life sciences,58,2026-12-16,3,3,https://clinicaltrials.gov/study/NCT06747676
+ct-NCT03727633,revival,Stopped clinical trial,Hepatocellular Carcinoma on Cirrhosis With Child A/B7 and Hepatic Intra Arterial Injection of Idarubicin/Lipiodol Emulsion,Life sciences,58,2026-12-18,3,3,https://clinicaltrials.gov/study/NCT03727633
+ct-NCT07704840,revival,Stopped clinical trial,"A Pilot Study to Evaluate the Efficacy, Safety and Tolerability of BMS-986368, a FAAH/MAGL Inhibitor, in Participants With Post-Stroke Spasticity (The STIPS Study)",Life sciences,58,2026-12-17,3,3,https://clinicaltrials.gov/study/NCT07704840
 ct-NCT06064279,revival,Stopped clinical trial,Harnessing Allo-immunity to Enhance Immune Checkpoint Inhibitor Responses in Advanced NSCLC,Life sciences,58,2026-12-16,3,3,https://clinicaltrials.gov/study/NCT06064279
+ct-NCT06747676,revival,Stopped clinical trial,GRAViceptive NEGlect Treatment in Acute Stroke Using Targeted Cranial ELECTrotherapy,Life sciences,58,2026-12-16,3,3,https://clinicaltrials.gov/study/NCT06747676
 ct-NCT05201144,revival,Stopped clinical trial,A Trial of Phosphodiesterase-5 Inhibitor in Neonatal Congenital Diaphragmatic Hernia (TOP-CDH),Life sciences,58,2026-12-14,3,3,https://clinicaltrials.gov/study/NCT05201144
-ct-NCT07680088,revival,Stopped clinical trial,Phase 2 Study of Pembrolizumab and Lenvatinib in Anal Squamous Cell Cancer,Life sciences,58,2026-12-09,3,3,https://clinicaltrials.gov/study/NCT07680088
-ct-NCT07126561,revival,Stopped clinical trial,Trastuzumab Deruxtecan to Treat HER2 + Newly Diagnosed Metastatic GI Cancers,Life sciences,58,2026-12-09,3,3,https://clinicaltrials.gov/study/NCT07126561
 im-Q1480395,import,Fine food,føtex Delikatesse,Fine food,58,,2,3,https://nsi.guide/?id=Q1480395
 im-Q141037098,import,Chocolatier,Yves Thuriès,Chocolatier,58,,2,3,https://nsi.guide/?id=Q141037098
 im-Q62384749,import,Pâtisserie,Smallcakes,Pâtisserie,58,,2,3,https://nsi.guide/?id=Q62384749
@@ -560,6 +559,7 @@ gz-5229243,closing,Insolvency: liquidator appointed,So Feed Me Limited,Fine dini
 gz-5235671,closing,Insolvency: liquidator appointed,All Ceramics Limited,"Workshop, making & print",58,2026-10-22,3,2,https://www.thegazette.co.uk/notice/5235671
 gz-5235000,closing,Insolvency: liquidator appointed,12 Rounds Boxing Ltd,Gym & wellness,58,2026-10-22,3,2,https://www.thegazette.co.uk/notice/5235000
 nto-oaW7214577395oaW7214705435,twins,Research twins,A lightweight YOLOv11n model with enhanced… × A Hybrid Deep Learning Approach for Early…,Seeing wildfires from orbit,58,2026-09-29,3,2,https://doi.org/10.1007/s10791-026-10621-z
+nto-oaW7210289214oaW7212118464,twins,Research twins,Identifying and connecting green space… × Determining Cooling Green Space Planning…,Keeping cities cool in heatwaves,58,2026-09-10,3,2,https://doi.org/10.1016/j.scs.2026.107892
 tm-UK00000681899,revival,Dormant trade mark,CAVEAU & CIE,wines & spirits,57,1998-08-20,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000681899
 tm-UK00000343496,revival,Dormant trade mark,DRI-PED,leather goods,57,1996-06-19,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000343496
 tm-UK00000068512,revival,Dormant trade mark,CAMWAL,porcelain & glass,57,1999-10-14,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000068512
@@ -573,14 +573,15 @@ tm-UK00000523394,revival,Dormant trade mark,DEYMEL,motoring & coachbuilding,57,2
 tm-UK00000532647,revival,Dormant trade mark,ROMAC,cutlery & blades,57,2002-06-16,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000532647
 tm-UK00000529248,revival,Dormant trade mark,BORE-MATIC,cutlery & blades,57,2002-02-09,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000529248
 gh-71948498,revival,Abandoned project,localstack,Software,57,2026-03-23,2,1,https://github.com/localstack/localstack
+gh-29261473,revival,Abandoned project,minio,Software,57,2026-04-24,2,1,https://github.com/minio/minio
+ct-NCT07126561,revival,Stopped clinical trial,Trastuzumab Deruxtecan to Treat HER2 + Newly Diagnosed Metastatic GI Cancers,Life sciences,57,2026-12-09,3,3,https://clinicaltrials.gov/study/NCT07126561
+ct-NCT07680088,revival,Stopped clinical trial,Phase 2 Study of Pembrolizumab and Lenvatinib in Anal Squamous Cell Cancer,Life sciences,57,2026-12-09,3,3,https://clinicaltrials.gov/study/NCT07680088
 ct-NCT05371054,revival,Stopped clinical trial,"Study of VIP152, Venetoclax, and Prednisone (VVIP) in Relapsed/Refractory Lymphoid Malignancies",Life sciences,57,2026-12-08,3,3,https://clinicaltrials.gov/study/NCT05371054
 ct-NCT07245992,revival,Stopped clinical trial,A Study of F8IL10 Intra-articular Treatment in Rheumatoid Arthritis,Life sciences,57,2026-12-07,3,3,https://clinicaltrials.gov/study/NCT07245992
-ct-NCT03355482,revival,Stopped clinical trial,MRI Evaluation Assessing Synovitis to Address the Unmet Need for Reliable Endpoints in SLE,Life sciences,57,2026-12-03,3,3,https://clinicaltrials.gov/study/NCT03355482
-ct-NCT06074705,revival,Stopped clinical trial,A Study of DS-1471a In Subjects With Advanced Solid Tumors,Life sciences,57,2026-12-03,3,3,https://clinicaltrials.gov/study/NCT06074705
+ct-NCT03355482,revival,Stopped clinical trial,MRI Evaluation Assessing Synovitis to Address the Unmet Need for Reliable Endpoints in SLE,Life sciences,57,2026-12-03,3,2,https://clinicaltrials.gov/study/NCT03355482
+ct-NCT06074705,revival,Stopped clinical trial,A Study of DS-1471a In Subjects With Advanced Solid Tumors,Life sciences,57,2026-12-03,3,2,https://clinicaltrials.gov/study/NCT06074705
 ct-NCT06006923,revival,Stopped clinical trial,Regorafenib in Combination With Pembrolizumab or Pembrolizumab for MSI-H Colorectal Cancer,Life sciences,57,2026-12-02,3,2,https://clinicaltrials.gov/study/NCT06006923
 ct-NCT05958199,revival,Stopped clinical trial,A Study of NPX267 for Subjects With Solid Tumors Known to Express HHLA2/B7-H7,Life sciences,57,2026-12-01,3,2,https://clinicaltrials.gov/study/NCT05958199
-ct-NCT06240728,revival,Stopped clinical trial,A Study of NPX887 for Participants With Solid Tumors Known to Express B7-H7/HHLA2,Life sciences,57,2026-12-01,3,2,https://clinicaltrials.gov/study/NCT06240728
-ct-NCT07566897,revival,Stopped clinical trial,A Phase I Study to Evaluate the Safety and Efficacy of L19IL2 in Combination With Ruxolitinib in Patients With Advanced Solid Tumors,Life sciences,57,2026-11-30,3,2,https://clinicaltrials.gov/study/NCT07566897
 im-Q106581549,import,Cheese & fine food,Zuivelhoeve,Cheese & fine food,57,,2,3,https://nsi.guide/?id=Q106581549
 im-Q111946652,import,Bags & leather,Strandbags,Bags & leather,57,,2,3,https://nsi.guide/?id=Q111946652
 im-Q6899504,import,Pâtisserie,Monginis (India),Pâtisserie,57,,2,3,https://nsi.guide/?id=Q6899504
@@ -593,7 +594,6 @@ gz-5228978,closing,Insolvency: administrator appointed,Allen-Vanguard Ltd,"Works
 gz-5228454,closing,Insolvency: liquidator appointed,Workplace Drink Solutions Ltd,"Workshop, making & print",57,2026-10-12,3,2,https://www.thegazette.co.uk/notice/5228454
 gz-5228414,closing,Insolvency: liquidator appointed,Cambridge Steel Structures Ltd,"Workshop, making & print",57,2026-10-12,3,2,https://www.thegazette.co.uk/notice/5228414
 gz-5233254,closing,Insolvency: winding-up order,M C S C Restaurants Limited,Fine dining & restaurant,57,2026-10-21,3,2,https://www.thegazette.co.uk/notice/5233254
-nto-oaW7204088319oaW7225228827,twins,Research twins,Portable microwave sensor system for… × Permittivity‑driven GaN FinFET microwave…,Detecting microplastics in water,57,2026-11-01,3,2,https://doi.org/10.1038/s41378-026-01413-y
 nto-oaW7165165010ghmahadiurrehmanpixelplantdiseasedetectioncnn,twins,Research twins,Mobile Application for Automated Plant… × mahadiurrehman-pixel/plant-disease-detection-…,Spotting crop disease from a phone photo,57,2026-08-10,3,1,https://doi.org/10.55041/ijcope.v2i6.239
 tm-UK00000231139,revival,Dormant trade mark,VARCIA,tailoring & fashion,56,1998-05-30,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000231139
 tm-UK00000544497,revival,Dormant trade mark,KING DICK,cutlery & blades,56,2003-09-15,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000544497
@@ -603,7 +603,6 @@ tm-UK00000548024,revival,Dormant trade mark,HARLANDIC,cutlery & blades,56,2004-0
 tm-UK00000552645,revival,Dormant trade mark,SPEEDONA,motoring & coachbuilding,56,2004-07-14,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000552645
 tm-UK00000569644,revival,Dormant trade mark,CUDDLEDOON,motoring & coachbuilding,56,2006-06-20,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000569644
 gh-62367558,revival,Abandoned project,hyper,Software,56,2026-11-04,2,2,https://github.com/vercel/hyper
-gh-276008164,revival,Abandoned project,ios_rule_script,Software,56,2026-10-27,2,2,https://github.com/blackmatrix7/ios_rule_script
 im-Q3622794,import,Instruments,Guitar Center,Instruments,56,,2,3,https://nsi.guide/?id=Q3622794
 im-Q4876153,import,Department store,Bealls (Florida-based),Department store,56,,2,3,https://nsi.guide/?id=Q4876153
 im-Q127428,import,Department store,Belk,Department store,56,,2,3,https://nsi.guide/?id=Q127428
@@ -644,7 +643,7 @@ im-Q10521868,import,Interiors,Hemtex,Interiors,56,,2,3,https://nsi.guide/?id=Q10
 im-Q124374469,import,Pâtisserie,Theobroma,Pâtisserie,56,,2,3,https://nsi.guide/?id=Q124374469
 im-Q15934678,import,Pâtisserie,Beijing DaoXiangCun (稻香村（北京）),Pâtisserie,56,,2,3,https://nsi.guide/?id=Q15934678
 im-Q126392274,import,Pâtisserie,Sodiê Doces,Pâtisserie,56,,2,3,https://nsi.guide/?id=Q126392274
-nto-oaW7162782179oaW7207611507,twins,Research twins,Early Prediction of Sepsis-Related… × Evaluation of new biomarkers for the early…,Catching sepsis early,56,2026-08-01,3,1,https://doi.org/10.3390/jcm15114199
+nto-oaW7204088319oaW7225228827,twins,Research twins,Portable microwave sensor system for… × Permittivity‑driven GaN FinFET microwave…,Detecting microplastics in water,56,2026-11-01,3,2,https://doi.org/10.1038/s41378-026-01413-y
 nto-oaW7171973673oaW7172450507,twins,Research twins,Evaluating surface water for genomic… × Genomic Surveillance of ESBL-Producing…,Antibiotic resistance in wastewater,56,2026-08-04,3,1,https://doi.org/10.1016/j.envadv.2026.100744
 nto-oaW7160127787oaW7171250450,twins,Research twins,A Machine Learning-Augmented Microwave… × Metallic landmine detection and…,Finding landmines,56,2026-07-25,3,1,https://doi.org/10.3390/signals7030040
 tm-UK00000010857,revival,Dormant trade mark,Potosi Silver,cutlery & blades,55,2003-02-16,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000010857
@@ -654,6 +653,7 @@ tm-UK00000306788,revival,Dormant trade mark,MAVA,tailoring & fashion,55,2006-10-
 tm-UK00000603609,revival,Dormant trade mark,UTILECON,motoring & coachbuilding,55,2002-01-05,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000603609
 tm-UK00000612596,revival,Dormant trade mark,DESMO,motoring & coachbuilding,55,2003-08-19,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000612596
 gh-918932603,revival,Abandoned project,UI-TARS-desktop,Software,55,2026-10-09,2,2,https://github.com/bytedance/UI-TARS-desktop
+gh-276008164,revival,Abandoned project,ios_rule_script,Software,55,2026-10-27,2,2,https://github.com/blackmatrix7/ios_rule_script
 gh-39038086,revival,Abandoned project,watchtower,Software,55,2025-12-17,2,1,https://github.com/containrrr/watchtower
 gh-21179164,revival,Abandoned project,qTox,Design & craft software,55,2025-02-16,2,1,https://github.com/qTox/qTox
 im-Q5047520,import,Gelato & ice cream,Carvel,Gelato & ice cream,55,,2,3,https://nsi.guide/?id=Q5047520
@@ -684,6 +684,8 @@ gz-5228032,closing,Insolvency: liquidator appointed,"
           Poyser (Printing Works) Limited","Workshop, making & print",55,2026-10-08,3,2,https://www.thegazette.co.uk/notice/5228032
 gz-5227114,closing,Insolvency: liquidator appointed,1St Able Building & Maintenance Limited,"Workshop, making & print",55,2026-10-08,3,2,https://www.thegazette.co.uk/notice/5227114
 gz-5233267,closing,Insolvency: liquidator appointed,Belsize Ventures Ltd,Gym & wellness,55,2026-10-19,3,2,https://www.thegazette.co.uk/notice/5233267
+tw-1163846802-1317451630,twins,Maker twins,PatternSoft × Moldeon,Sewing & tailoring patterns,55,2026-07-30,2,1,https://github.com/DRYTRIX/PatternSoft
+nto-oaW7162782179oaW7207611507,twins,Research twins,Early Prediction of Sepsis-Related… × Evaluation of new biomarkers for the early…,Catching sepsis early,55,2026-08-01,3,1,https://doi.org/10.3390/jcm15114199
 nto-ghmdzaheerjkMosquitoDetectionSystemPreventMosquitoborneDisea,twins,Research twins,mdzaheerjk/Mosquito-Detection-System-Prevent-… × Saheed7/Mosquito-Detection-System,Hearing mosquitoes,55,2026-05-05,2,1,https://github.com/mdzaheerjk/Mosquito-Detection-System-Prevent-Mosquito-borne-Diseases
 nto-oaW7160559770oaW7169724518,twins,Research twins,Urban Forest Ecosystem Approaches to… × Linking environmental indicators to heat…,Keeping cities cool in heatwaves,55,2026-07-19,3,1,https://doi.org/10.23960/jsl.v14i2.1354
 tm-UK00000196013,revival,Dormant trade mark,JOHN COPLEY & SONS SHEFFIELD,cutlery & blades,54,2008-06-17,3,1,https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00000196013
@@ -699,7 +701,6 @@ gh-883252811,revival,Abandoned project,ink-kit,Software,54,2025-10-20,2,1,https:
 gh-101782647,revival,Abandoned project,fairseq,Software,54,2025-09-30,2,1,https://github.com/facebookresearch/fairseq
 gh-373462930,revival,Abandoned project,muzic,Design & craft software,54,2026-08-05,2,1,https://github.com/microsoft/muzic
 gh-36502584,revival,Abandoned project,react-page,Software,54,2026-07-28,2,1,https://github.com/react-page/react-page
-gh-16607984,revival,Abandoned project,go-sqlmock,Software,54,2026-07-10,2,1,https://github.com/DATA-DOG/go-sqlmock
 im-Q65164356,import,Gelato & ice cream,Chiquinho Sorvetes,Gelato & ice cream,54,,2,3,https://nsi.guide/?id=Q65164356
 im-Q10348714,import,Department store,Pernambucanas,Department store,54,,2,3,https://nsi.guide/?id=Q10348714
 im-Q38250832,import,Confectioner,Kilwins,Confectioner,54,,2,3,https://nsi.guide/?id=Q38250832
@@ -728,6 +729,7 @@ gh-737898780,revival,Abandoned project,maybe,Software,53,2025-07-24,2,1,https://
 gh-99761907,revival,Abandoned project,react-beautiful-dnd,Software,53,2025-08-18,2,1,https://github.com/atlassian/react-beautiful-dnd
 gh-77788381,revival,Abandoned project,lowlevelprogramming-university,Design & craft software,53,2025-03-24,2,1,https://github.com/gurugio/lowlevelprogramming-university
 gh-3112748,revival,Abandoned project,games,Software,53,2025-09-13,2,1,https://github.com/leereilly/games
+gh-16607984,revival,Abandoned project,go-sqlmock,Software,53,2026-07-10,2,1,https://github.com/DATA-DOG/go-sqlmock
 gh-48780523,revival,Abandoned project,tilix,Software,53,2026-07-01,2,1,https://github.com/gnunn1/tilix
 im-Q11188787,import,Shoemaker,ABCマート,Shoemaker,53,,2,3,https://nsi.guide/?id=Q11188787
 im-Q4081686,import,Shoemaker,Belwest,Shoemaker,53,,2,3,https://nsi.guide/?id=Q4081686
@@ -782,7 +784,6 @@ gh-585961455,revival,Abandoned project,SPlayer,Design & craft software,52,2026-0
 gz-5231496,closing,Insolvency: liquidator appointed,Juno Glass Limited,"Workshop, making & print",52,2026-10-16,3,2,https://www.thegazette.co.uk/notice/5231496
 gz-5231526,closing,Insolvency: liquidator appointed,Cl Transport & Logistics Limited,Gym & wellness,52,2026-10-16,3,2,https://www.thegazette.co.uk/notice/5231526
 nto-oaW7131905264oaW7165812312,twins,Research twins,Fungal Disease Detection on Vegetable Crops… × New computer vision tools help to assess…,Spotting crop disease from a phone photo,52,2026-06-24,3,1,https://doi.org/10.3390/agriculture16050541
-nto-oaW7162466439oaW7169856614,twins,Research twins,Early Prediction of Neonatal Sepsis using… × Artificial Intelligence for Early Prediction…,Catching sepsis early,52,2026-09-08,3,2,https://doi.org/10.7199/ped.oncall.2027.14
 nto-oaW7169872305oaW7204919485,twins,Research twins,Municipal wastewater surveillance reveals… × Wastewater Metagenomic Surveillance Reveals…,Antibiotic resistance in wastewater,52,2026-08-31,3,2,https://doi.org/10.64898/2026.07.19.26358431
 gh-317836248,revival,Abandoned project,Clone-Wars,Software,51,2024-08-06,2,1,https://github.com/GorvGoyl/Clone-Wars
 gh-2700474,revival,Abandoned project,fastjson,Software,51,2026-07-29,2,1,https://github.com/alibaba/fastjson
@@ -790,6 +791,7 @@ gz-5231983,closing,Insolvency: administrator appointed,"
           Appletree Joinery Products Limited","Workshop, making & print",51,2026-10-15,3,2,https://www.thegazette.co.uk/notice/5231983
 gz-5230803,closing,Insolvency: liquidator appointed,Lindsey Catering Co. Limited,Fine dining & restaurant,51,2026-10-15,3,2,https://www.thegazette.co.uk/notice/5230803
 gz-5230798,closing,Insolvency: liquidator appointed,Longitude Systems Engineering Limited,"Workshop, making & print",51,2026-10-15,3,2,https://www.thegazette.co.uk/notice/5230798
+nto-oaW7162466439oaW7169856614,twins,Research twins,Early Prediction of Neonatal Sepsis using… × Artificial Intelligence for Early Prediction…,Catching sepsis early,51,2026-09-08,3,2,https://doi.org/10.7199/ped.oncall.2027.14
 nto-oaW7160518948oaW7165861404,twins,Research twins,A multi-scale framework for cross-boundary… × Multi-Scale Uncertainty Propagation in…,Keeping cities cool in heatwaves,51,2026-06-25,3,1,https://doi.org/10.1016/j.apgeog.2026.104047
 gh-614764248,revival,Abandoned project,tabby,Software,50,2026-06-30,2,1,https://github.com/TabbyML/tabby
 gz-5230461,closing,Insolvency: liquidator appointed,Glasgow Packaging And Print Limited,"Workshop, making & print",50,2026-10-14,3,2,https://www.thegazette.co.uk/notice/5230461
@@ -803,14 +805,14 @@ gh-69043435,revival,Abandoned project,react-native-modal,Software,49,2026-01-29,
 nto-oaW7128162339oaW7162240259,twins,Research twins,Influence of polyethylene microplastics on… × Machine Learning-Guided Electrochemical…,Detecting microplastics in water,49,2026-05-23,3,1,https://doi.org/10.1016/j.jwpe.2026.109601
 gh-1129010,revival,Abandoned project,jQuery-File-Upload,Software,48,2026-04-08,2,1,https://github.com/blueimp/jQuery-File-Upload
 gz-5234279,closing,Insolvency: liquidator appointed,Ledgerwood Morgan (Sports Cars) Limited,Gym & wellness,48,2026-10-20,3,2,https://www.thegazette.co.uk/notice/5234279
-tw-1152252383-1161097694,twins,Maker twins,ha-integration × ha-sanremo-you,Espresso machine mods,48,2026-02-18,2,1,https://github.com/gaggimate/ha-integration
-tw-1073357285-1172268337,twins,Maker twins,loom-lang × LOOM_PROGRAMMING_LANGUAGE,Looms & weaving,48,2026-03-04,2,1,https://github.com/Tactic-Dev/loom-lang
+tw-1172268337-1073357285,twins,Maker twins,LOOM_PROGRAMMING_LANGUAGE × loom-lang,Looms & weaving,48,2026-03-04,2,1,https://github.com/hnpf/LOOM_PROGRAMMING_LANGUAGE
 tw-1207837001-1119621731,twins,Maker twins,metbarista × Meticulous-OpenAPI-Documentation,Espresso machine mods,48,2026-04-11,2,1,https://github.com/nakashon/metbarista
 nto-oaW7147306163ghkhh4lidSignBridge,twins,Research twins,SyriSign: A Parallel Corpus for Arabic Text… × khh4lid/SignBridge,Translating sign language,48,2026-04-23,2,1,https://doi.org/10.48550/arxiv.2603.29219
 nto-oaW7122527045oaW7155721575,twins,Research twins,Functionalized carbon nanotubes for… × Electrochemical Lithium‐Ion Recovery from…,Recycling lithium-ion batteries,48,2026-04-26,3,1,https://doi.org/10.1039/d5ra07566a
 nto-oaW7140393024oaW7155533225,twins,Research twins,Machine Learning Calibration Transfer for… × A temporal deep learning framework for…,Cheap air-quality sensors,48,2026-04-23,3,1,https://doi.org/10.3390/atmos17040335
 gh-73681508,revival,Abandoned project,wepy,Software,47,2026-03-18,2,1,https://github.com/Tencent/wepy
 gz-5227488,closing,Insolvency: liquidator appointed,Hh Management Services Limited,Gym & wellness,47,2026-10-09,3,2,https://www.thegazette.co.uk/notice/5227488
+tw-1152252383-1161097694,twins,Maker twins,ha-integration × ha-sanremo-you,Espresso machine mods,47,2026-02-18,2,1,https://github.com/gaggimate/ha-integration
 gh-12820537,revival,Abandoned project,slate,Software,46,2026-02-01,2,1,https://github.com/slatedocs/slate
 gh-640317662,revival,Abandoned project,vanna,Software,46,2026-02-02,2,1,https://github.com/vanna-ai/vanna
 gh-609535399,revival,Abandoned project,NekoBoxForAndroid,Software,46,2026-02-09,2,1,https://github.com/MatsuriDayo/NekoBoxForAndroid
