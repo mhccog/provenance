@@ -92,3 +92,19 @@
   .five li .pv-art-five{width:46px;height:46px}
   .pv-step{min-width:54px}
 }
+
+/* v2: painted illustrations */
+img.pv-art, img.pv-deskart, img.pv-tabart { object-fit: cover; border-radius: 8px; border: 1px solid var(--line); background: var(--paper-2); display: block; }
+img.pv-deskart { aspect-ratio: 1 / 1; object-position: 50% 50%; }
+img.pv-tabart { display: none; }
+@media (max-width: 760px) {
+  /* one compact picture-led filter row: the desk tiles fold into the tabs, so leads start sooner */
+  .pv-desks { display: none; }
+  .tabs { gap: 8px; margin-top: 18px; border-bottom: 0; padding: 2px 0 6px; scroll-snap-type: x proximity; }
+  .tabs button { flex-direction: column; gap: 4px; padding: 6px 8px 7px; min-width: 84px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); scroll-snap-align: start; font-size: 12.5px; line-height: 1.2; }
+  .tabs button[aria-selected=true] { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); font-weight: 600; }
+  .tabs button .dot { display: none; }
+  .tabs img.pv-tabart { display: block; width: 68px; height: 50px; border-radius: 7px; }
+  .tabs button[data-tab="all"]::before { content: ""; display: block; width: 68px; height: 50px; border-radius: 7px; border: 1px solid var(--line);
+    background: url("img/desk-revival.webp") 0 0/50% 50% no-repeat, url("img/desk-import.webp") 100% 0/50% 50% no-repeat, url("img/desk-closing.webp") 0 100%/50% 50% no-repeat, url("img/desk-twins.webp") 100% 100%/50% 50% no-repeat; }
+}

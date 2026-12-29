@@ -44,7 +44,7 @@
     for (const b of $$("#tabs button")) {
       const t = b.dataset.tab; $(".n", b).textContent = t === "all" ? LEADS.length : LEADS.filter((l) => l.tab === t).length;
     }
-    renderFive(); fillFilters(); readHash(); render(); bind(); renderDeskTiles();
+    renderFive(); fillFilters(); readHash(); render(); bind(); renderDeskTiles(); addTabArt();
   }
 
   function renderFive() {
@@ -108,6 +108,15 @@
     cursor = -1;
     if (view === "map" && mapReady) drawMap();
     renderDeskTiles(); renderGlance();
+  }
+
+  // mobile: the desk tabs become the one picture-led filter row (desk tiles are hidden there)
+  function addTabArt() {
+    if (!window.PV) return;
+    for (const b of $$("#tabs button")) {
+      const t = b.dataset.tab; if (t === "all" || $(".pv-tabart", b)) continue;
+      b.insertAdjacentHTML("afterbegin", PV.deskArt(t, "pv-tabart"));
+    }
   }
 
   /* ---------- visuals: desk tiles and the picture of the desk ---------- */
