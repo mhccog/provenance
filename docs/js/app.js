@@ -44,12 +44,13 @@
     for (const b of $$("#tabs button")) {
       const t = b.dataset.tab; $(".n", b).textContent = t === "all" ? LEADS.length : LEADS.filter((l) => l.tab === t).length;
     }
-    renderFive(); fillFilters(); readHash(); render(); bind();
+    renderFive(); fillFilters(); readHash(); render(); bind(); renderDeskTiles();
   }
 
   function renderFive() {
     $("#five").innerHTML = DATA.today.map((id) => BY[id]).filter(Boolean).map((l) => `
       <li tabindex="0" data-id="${esc(l.id)}" aria-label="${esc(l.title)}">
+        ${PV.tile(l, "pv-art pv-art-five")}
         <span class="k"><i class="dot ${l.tab}"></i>${esc(l.tabName)}</span>
         <h3>${esc(l.title)}</h3><p>${esc(l.worth)}</p>
         <span class="s">Score ${l.score} · ${esc(l.category || l.kind || "")}</span>
@@ -78,9 +79,10 @@
 
   function card(l, i) {
     const s = st(l.id);
-    return `<li class="lead" tabindex="0" data-id="${esc(l.id)}" data-i="${i}" style="animation-delay:${Math.min(i, 12) * 18}ms">
+    return `<li class="lead pv-lead" tabindex="0" data-id="${esc(l.id)}" data-i="${i}" style="animation-delay:${Math.min(i, 12) * 18}ms">
+      ${PV.tile(l)}
       <div class="top"><div><span class="k"><i class="dot ${l.tab}"></i>${esc(l.kind || l.tabName)}${l.luxury ? ' <span class="lux" title="Luxury, heritage or craft">◆</span>' : ""}</span>
-      <h3>${esc(l.title)}</h3></div><div class="score" title="Score: value, freshness and fit"><b>${l.score}</b><span>score</span></div></div>
+      <h3>${esc(l.title)}</h3></div><div class="score" title="Score: value, freshness and fit">${PV.dial(l.score)}<span>score</span></div></div>
       <p class="sub">${esc(l.subtitle)}</p>
       <p class="worth">${esc(l.worth)}</p>
       <div class="meta"><span class="pill">${bars(l.trust.level, "Trust: " + l.trust.label)} ${esc(l.trust.label)}</span>
@@ -105,6 +107,45 @@
     $("#count").textContent = `${shown.length} lead${shown.length === 1 ? "" : "s"}${t}${shown.length > max ? `, showing ${max}` : ""}${warn}`;
     cursor = -1;
     if (view === "map" && mapReady) drawMap();
+    renderDeskTiles(); renderGlance();
+  }
+
+  /* ---------- visuals: desk tiles and the picture of the desk ---------- */
+  const DESK_LINE = {
+    revival: "Dormant names, houses and projects worth reviving",
+    import: "Brands thriving abroad, none mapped in the UK",
+    closing: "Closing UK firms with unusual kit",
+    twins: "Strangers building the same rare thing",
+  };
+  function renderDeskTiles() {
+    const el = $("#deskTiles"); if (!el || !window.PV) return;
+    const total = LEADS.length || 1;
+    el.innerHTML = PV.DESKS.map(([k, name]) => {
+      const c = LEADS.filter((l) => l.tab === k).length;
+      return `<button type="button" class="pv-desk${tab === k ? " on" : ""}" data-desk="${k}" aria-pressed="${tab === k}" style="--dc:var(--${k})">
+        ${PV.deskArt(k)}
+        <span class="pv-desk-txt"><span class="pv-desk-n">${c}</span><span class="pv-desk-name">${esc(name)}</span><span class="pv-desk-line">${esc(DESK_LINE[k])}</span></span>
+        <span class="pv-desk-bar" aria-hidden="true"><i style="width:${(c / total) * 100}%"></i></span>
+      </button>`;
+    }).join("");
+    $$(".pv-desk", el).forEach((b) => (b.onclick = () => { const k = b.dataset.desk; setTab(tab === k ? "all" : k); }));
+  }
+  function renderGlance() {
+    const body = $("#glanceBody"); if (!body || !window.PV) return;
+    const pool = shown;
+    const mini = $("#glanceMini");
+    if (mini) mini.innerHTML = PV.deskStrip(LEADS).split("</div>")[0] + "</div>";
+    const scope = tab === "all" ? "all desks" : DATA.tabs[tab].name;
+    const dateNote = { all: "Each lead's own date: when a mark lapsed or a house dissolved, when a notice was published, when a twin's newer side started. Import leads carry no date.", revival: "When each mark lapsed or each house was dissolved (projects and trials: last record date).", import: "", closing: "When each insolvency notice was published.", twins: "When the newer of the two sides started." }[tab];
+    const dated = pool.filter((l) => l.date).length;
+    body.innerHTML = `<div class="pv-g-grid">
+      <div class="pv-g-card"><h3>Leads by desk</h3>${PV.deskStrip(LEADS)}</div>
+      <div class="pv-g-card"><h3>Your pipeline <span class="hint">· ${esc(scope)}, saved in this browser</span></h3>${PV.pipeline(pool, st, STATUSES)}</div>
+      <div class="pv-g-card"><h3>Biggest categories <span class="hint">· ${esc(scope)}, tap to filter</span></h3>${PV.catBars(pool.filter((l) => !state.cat || l.category === state.cat).length === pool.length && !state.cat ? pool : LEADS.filter((l) => (tab === "all" || l.tab === tab) && (!state.kind || l.kind === state.kind) && (!state.status || st(l.id) === state.status) && (!state.lux || l.luxury || l.craft)), state.cat)}</div>
+      ${dated >= 3 ? `<div class="pv-g-card"><h3>Timeline <span class="hint">· ${esc(scope)}</span></h3>${PV.timeline(pool)}<p class="hint">${esc(dateNote)}</p></div>` : ""}
+    </div>
+    <p class="hint pv-illus">Illustrations on the cards are drawn for each category. They are not pictures of the named business, brand or project.</p>`;
+    $$("[data-cat]", body).forEach((b) => (b.onclick = () => { state.cat = state.cat === b.dataset.cat ? "" : b.dataset.cat; $("#cat").value = state.cat; render(); }));
   }
 
   function openLead(id, push = true) {
@@ -121,11 +162,13 @@
     if (l.tab === "twins") middle = `<h4>The two sides</h4><div class="sides">${l.sides.map((s) => `<div class="side"><b><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a></b>${esc(s.by || "")}<br><span class="hint">${esc([(s.place || {}).city, (s.place || {}).countryName || (s.place || {}).country].filter(Boolean).join(", "))} · ${esc(s.source)} · ${esc(s.created || "")}${s.stars != null ? ` · ★${s.stars}` : ""}</span>${s.desc ? `<p style="margin:6px 0 0">${esc(s.desc)}</p>` : ""}</div>`).join("")}</div>
       <h4>Why an intro is valuable</h4><p class="quote">${esc(l.why)}</p><p class="hint">Found by: ${esc(l.origin)}.</p>`;
     const who = (l.who || []).map((w) => `<li>${esc(w)}</li>`).join("");
+    const visual = l.tab === "twins" ? PV.twinView(l) : PV.dateLine(l);
     $("#detail").innerHTML = `<article class="d">
-      <span class="d-k"><i class="dot ${l.tab}"></i>${esc(l.tabName)} · ${esc(l.kind || "")} · score ${l.score}</span>
+      <div class="pv-d-head">${PV.tile(l, "pv-art pv-art-detail")}<div><span class="d-k"><i class="dot ${l.tab}"></i>${esc(l.tabName)} · ${esc(l.kind || "")} · score ${l.score}</span>
       <h2 class="d-title" id="d-title">${esc(l.title)}</h2>
-      <p class="d-sub">${esc(l.subtitle)}</p>
+      <p class="d-sub">${esc(l.subtitle)}</p></div></div>
       <p class="d-worth">${esc(l.worth)}</p>
+      ${visual}${visual && l.tab !== "twins" ? '<p class="hint pv-illus">Dates drawn from this lead\'s own record.</p>' : ""}
       <h4>Your status</h4>
       <div class="tracker" role="group" aria-label="Status">${STATUSES.map(([k, v]) => `<button type="button" data-st="${k}" aria-pressed="${st(id) === k}">${v}</button>`).join("")}</div>
       <textarea class="notes" placeholder="Notes (stay in this browser)…" aria-label="Notes">${esc(rec.notes || "")}</textarea>
@@ -136,19 +179,21 @@
       <h4>Who might want it</h4><ul class="who">${who}</ul>
       <h4>Suggested deal</h4><p class="move">${esc(l.deal)}</p>
       ${l.warning ? `<p class="warn">${esc(l.warning)}</p>` : ""}
+      <details class="pv-fold pv-fold-d"><summary>Outreach draft, content angle and sources</summary>
       <h4>Outreach draft <span class="hint" style="text-transform:none;letter-spacing:0">(copy, edit and send yourself. Nothing is sent from here)</span></h4>
       <div class="draft"><textarea aria-label="Outreach draft">${esc(l.outreach)}</textarea><button class="ghost copy" type="button">Copy</button></div>
       <h4>Content angle</h4><p class="move">${esc(l.angle)}</p>
       <h4>Sources</h4><ul class="srcs">${l.sources.map((s) => `<li><span><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a><br><small>${esc(s.licence || "")}</small></span><small>${esc({ official: "Official record", academic: "Scholarly", platform: "Platform data", community: "Community data", "official-stale": "Official, stale" }[s.trust] || s.trust || "")}</small></li>`).join("")}</ul>
       <p class="hint" style="margin-top:12px">Trust: ${esc(l.trust.label)} · Freshness: ${esc(l.freshness.label)}${l.trust.deadLinks.length ? " · a source link failed today's check" : ""}</p>
       <p class="hint">Referral fees must be disclosed to both sides. <a href="#rules" data-goto="rules">Read the rules</a> before outreach.</p>
+      </details>
     </article>`;
     const d = $("#drawer"); d.classList.add("open"); d.setAttribute("aria-hidden", "false");
     document.body.style.overflow = "hidden";
     $(".drawer-panel").scrollTop = 0; $(".drawer-panel").focus();
     $$(".tracker button", d).forEach((b) => b.onclick = () => {
       store[id] = { ...(store[id] || {}), status: b.dataset.st, at: new Date().toISOString() }; saveStore();
-      $$(".tracker button", d).forEach((x) => x.setAttribute("aria-pressed", x === b)); toast("Status saved"); refreshCard(id);
+      $$(".tracker button", d).forEach((x) => x.setAttribute("aria-pressed", x === b)); toast("Status saved"); refreshCard(id); renderGlance();
     });
     const n = $(".notes", d); n.oninput = () => { store[id] = { ...(store[id] || {}), notes: n.value }; saveStore(); clearTimeout(n.t); n.t = setTimeout(() => refreshCard(id), 600); };
     $(".copy", d).onclick = async () => { const t = $(".draft textarea", d); try { await navigator.clipboard.writeText(t.value); } catch { t.select(); document.execCommand("copy"); } toast("Draft copied"); };

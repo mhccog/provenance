@@ -1,0 +1,94 @@
+/* Provenance visuals: desk tiles, picture-led cards, charts. Same paper, ink and desk colours as style.css. */
+.pv-fold{margin-top:6px}
+.pv-fold>summary{cursor:pointer;color:var(--muted);font-size:14px;list-style:none;display:inline-flex;align-items:center;gap:6px;padding:4px 0}
+.pv-fold>summary::-webkit-details-marker{display:none}
+.pv-fold>summary::before{content:"";width:7px;height:7px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(-45deg);transition:transform .15s}
+.pv-fold[open]>summary::before{transform:rotate(45deg)}
+.pv-fold>p{margin-top:6px}
+.pv-fold-d{margin-top:18px;border-top:1px solid var(--line);padding-top:6px}
+.pv-fold-d>summary{color:var(--ink-2);font-weight:500}
+
+.pv-desks{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:22px 0 6px}
+.pv-desk{display:grid;grid-template-columns:64px 1fr;grid-template-rows:auto auto;gap:6px 12px;align-items:center;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:12px;cursor:pointer;color:var(--ink);font:inherit;transition:border-color .15s, box-shadow .15s, transform .15s}
+.pv-desk:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:var(--line-2)}
+.pv-desk.on{border-color:var(--dc);box-shadow:inset 0 0 0 1px var(--dc)}
+.pv-deskart{width:64px;height:64px;grid-row:1}
+.pv-desk-txt{display:flex;flex-direction:column;min-width:0}
+.pv-desk-n{font:400 28px/1 var(--serif);color:var(--dc)}
+.pv-desk-name{font-weight:600;font-size:14px;margin-top:3px}
+.pv-desk-line{font-size:12px;color:var(--muted);line-height:1.3;margin-top:2px}
+.pv-desk-bar{grid-column:1/-1;height:4px;border-radius:2px;background:var(--paper-2);overflow:hidden}
+.pv-desk-bar i{display:block;height:100%;background:var(--dc);opacity:.8}
+
+.pv-art{width:64px;height:64px;flex:none;display:block}
+.five li .pv-art-five{width:56px;height:56px;position:absolute;right:12px;top:12px}
+.five li{padding-right:16px}
+.five li .k{padding-right:60px}
+.lead.pv-lead{display:grid;grid-template-columns:64px 1fr;column-gap:14px;row-gap:6px;align-items:start}
+.lead.pv-lead>.pv-art{grid-row:1/span 6}
+.lead.pv-lead .score{display:flex;flex-direction:column;align-items:center;gap:0}
+.pv-dial{width:44px;height:44px;display:block}
+.lead .score span{font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+
+.pv-glance{margin:14px 0 4px;border:1px solid var(--line);border-radius:var(--r);background:var(--card)}
+.pv-glance>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:12px;padding:10px 14px}
+.pv-glance>summary::-webkit-details-marker{display:none}
+.pv-glance>summary::after{content:"";width:7px;height:7px;border-right:1.5px solid var(--muted);border-bottom:1.5px solid var(--muted);transform:rotate(45deg);margin-left:auto;transition:transform .15s}
+.pv-glance[open]>summary::after{transform:rotate(-135deg)}
+.pv-glance-t{font-weight:600;font-size:14px;white-space:nowrap}
+.pv-glance-mini{flex:1;max-width:260px}
+.pv-glance-mini .pv-strip{height:8px}
+.pv-glance-body{padding:4px 14px 14px}
+.pv-g-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pv-g-card{border:1px solid var(--line);border-radius:8px;padding:12px 14px;background:var(--paper)}
+.pv-g-card h3{margin:0 0 10px;font:500 12px/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2)}
+.pv-g-card h3 .hint{text-transform:none;letter-spacing:0;font-weight:400}
+.pv-strip{display:flex;height:14px;border-radius:7px;overflow:hidden;gap:2px;background:var(--paper-2)}
+.pv-strip span{display:block;height:100%}
+.pv-stripkey{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:8px;font-size:12.5px;color:var(--ink-2)}
+.pv-stripkey i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px}
+.pv-stripkey small{color:var(--muted)}
+.pv-bars{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:3px}
+.pv-bars button{display:grid;grid-template-columns:minmax(90px,40%) 1fr 34px;gap:8px;align-items:center;width:100%;background:none;border:0;padding:3px 4px;border-radius:6px;cursor:pointer;font:inherit;font-size:12.5px;color:var(--ink);text-align:left}
+.pv-bars button:hover{background:var(--paper-2)}
+.pv-bars button.on{background:var(--gold-soft)}
+.pv-bars .lbl{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pv-bars .lbl::first-letter{text-transform:uppercase}
+.pv-bars .track{height:9px;background:var(--paper-2);border-radius:5px;overflow:hidden;border:1px solid var(--line)}
+.pv-bars .fill{display:block;height:100%;border-radius:5px;opacity:.85}
+.pv-bars .n{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.pv-time{width:100%;height:auto;display:block}
+.pv-pipe{display:flex;align-items:stretch;gap:4px;flex-wrap:wrap}
+.pv-step{flex:1;min-width:62px;display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 4px;border:1px solid var(--line);border-radius:8px;background:var(--card);font-size:12px;color:var(--ink-2)}
+.pv-step b{font:400 22px/1 var(--serif);color:var(--ink)}
+.pv-step .dot{width:8px;height:8px;border-radius:50%}
+.pv-step.zero{opacity:.6}
+.pv-arrow{align-self:center;color:var(--muted);font-size:18px}
+.pv-arrow.sep{width:1px;height:28px;background:var(--line-2);margin:0 4px}
+.pv-illus{font-size:12px;margin:8px 0 0}
+
+.pv-d-head{display:flex;gap:14px;align-items:flex-start;padding-right:30px}
+.pv-art-detail{width:72px;height:72px}
+.pv-d-head .d-title{margin-top:4px}
+.pv-fig{margin:12px 0 2px}
+.pv-fig svg{width:100%;height:auto;display:block}
+.pv-fig figcaption{font-size:11.5px;color:var(--muted);margin-top:2px}
+.pv-dates svg{max-height:92px}
+
+@media (max-width:1000px){.pv-desks{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:760px){
+  .pv-g-grid{grid-template-columns:1fr}
+  .pv-glance>summary .hint{display:none}
+}
+@media (max-width:520px){
+  .pv-desks{gap:8px;margin-top:16px}
+  .pv-desk{grid-template-columns:44px 1fr;gap:4px 8px;padding:9px}
+  .pv-deskart{width:44px;height:44px}
+  .pv-desk-n{font-size:22px}
+  .pv-desk-name{font-size:12.5px}
+  .pv-desk-line{display:none}
+  .lead.pv-lead{grid-template-columns:52px 1fr;column-gap:10px}
+  .lead.pv-lead .pv-art{width:52px;height:52px}
+  .five li .pv-art-five{width:46px;height:46px}
+  .pv-step{min-width:54px}
+}

@@ -16,6 +16,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="vendor/maplibre-gl.css">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="visuals.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to leads</a>
@@ -40,8 +41,10 @@
     <div class="wrap">
       <div class="intro">
         <h1>Rare deals, found in public records.</h1>
-        <p>Every morning: dormant heritage names worth reviving, brands the UK hasn't got yet, closing businesses with remarkable kit, and strangers building the same rare thing. You make the introduction; you earn the fee.</p>
+        <details class="pv-fold"><summary>What this desk finds</summary><p>Every morning: dormant heritage names worth reviving, brands the UK hasn't got yet, closing businesses with remarkable kit, and strangers building the same rare thing. You make the introduction; you earn the fee.</p></details>
       </div>
+
+      <section class="pv-desks" id="deskTiles" aria-label="The four desks: tap one to filter"></section>
 
       <section class="today" aria-labelledby="today-h">
         <div class="section-head"><h2 id="today-h">Today's five</h2><span class="hint">the strongest lead in each desk, plus one</span></div>
@@ -69,6 +72,10 @@
         <label class="toggle"><input type="checkbox" id="lux"> Luxury &amp; craft only</label>
         <button class="ghost" id="viewmap" type="button">Show on map</button>
       </div>
+      <details class="pv-glance" id="glance">
+        <summary><span class="pv-glance-t">Picture of the desk</span><span class="pv-glance-mini" id="glanceMini" aria-hidden="true"></span><span class="hint">desks, categories, dates, your pipeline</span></summary>
+        <div class="pv-glance-body" id="glanceBody"></div>
+      </details>
       <p class="count" id="count" aria-live="polite"></p>
       <ul class="leads" id="leads"></ul>
       <div class="more-row"><button class="ghost" id="more" type="button" hidden>Show more</button></div>
@@ -111,6 +118,7 @@
   <p id="foot-gen"></p>
 </div></footer>
 <script src="vendor/maplibre-gl.js" defer></script>
+<script src="js/visuals.js" defer></script>
 <script src="js/app.js" defer></script>
 </body>
 </html>
