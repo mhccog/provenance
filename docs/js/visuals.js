@@ -1,24 +1,24 @@
-/* Provenance visuals: painted scenes for desks and category illustrations for leads, drawn from each lead's own fields.
+/* Provenance visuals: print scenes for desks and category illustrations for leads, drawn from each lead's own fields.
    Everything here is an illustration of a category, never a picture of the named lead. */
 window.PV = (() => {
   const C = { revival: "#7d2f3b", import: "#2f5d50", closing: "#2c4a6e", twins: "#8a6a2f" };
   const INK = "#3a342b", GOLD = "#a8843a", PAPER = "#fbf7ef";
-  // Painted category illustrations (created, docs/img/cat-*.webp). Each lead's category or kind picks one.
+  // Two-colour print category illustrations (created, docs/img/cat-*.webp). Each lead's category or kind picks one.
   const ART = {
-    jewellery: "jeweller's bench with a ring, pocket watch and loupe",
-    fashion: "tailor's cloth, shears, leather shoes and a leather bag",
-    bakery: "cakes, bread, chocolates and gelato",
-    drink: "wine, spirits, tea and cheese",
-    hospitality: "hotel bell, room key, serving cloche and coffee",
-    perfume: "perfume bottles and dried flowers",
-    interiors: "armchair, porcelain, crystal and flowers",
-    workshop: "hand tools, a violin, a printing press and cutlery",
-    motoring: "classic car, sailing yacht and riding saddle",
-    studio: "film camera, gramophone and a painting on an easel",
-    science: "laboratory flasks and a microscope",
-    software: "designer's desk with a computer and rolled plans",
-    heritage: "old ivy-covered townhouse behind an iron gate",
-    wellness: "dumbbells, yoga mat and towels",
+    jewellery: "a ring with a cut stone",
+    fashion: "a tailor's dress form",
+    bakery: "a tiered cake on a stand",
+    drink: "a wine bottle and glass",
+    hospitality: "a hotel service bell",
+    perfume: "a perfume flacon",
+    interiors: "an armchair",
+    workshop: "a violin",
+    motoring: "a classic car",
+    studio: "a gramophone",
+    science: "a microscope",
+    software: "a laptop showing a drawn plan",
+    heritage: "an old townhouse behind railings",
+    wellness: "a dumbbell",
   };
   const MAP = [
     [/software/i, "software"],
@@ -47,14 +47,14 @@ window.PV = (() => {
   const glyphName = (l) => (l.tab === "twins" ? (l.category || "same rare thing") : (l.category || l.kind || ""));
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
-  // lead picture: the painted illustration for its category
+  // lead picture: the print illustration for its category
   function tile(l, cls = "pv-art") {
     const key = glyphKey(l);
-    return '<img class="' + cls + '" src="img/cat-' + key + '.webp" width="320" height="320" loading="lazy" decoding="async" alt="Illustration for ' + esc(glyphName(l)) + ": " + esc(ART[key]) + '">';
+    return '<img class="' + cls + '" src="img/cat-' + key + '-v3.webp" width="320" height="320" loading="lazy" decoding="async" alt="Illustration for ' + esc(glyphName(l)) + ": " + esc(ART[key]) + '">';
   }
-  // desk picture: one painted scene per desk
+  // desk picture: one print scene per desk
   function deskArt(tab, cls = "pv-deskart") {
-    return '<img class="' + cls + '" src="img/desk-' + tab + '.webp" width="480" height="360" decoding="async" alt="" aria-hidden="true">';
+    return '<img class="' + cls + '" src="img/desk-' + tab + '-v3.webp" width="480" height="360" decoding="async" alt="" aria-hidden="true">';
   }
 
   /* ---------- charts, all drawn from the leads currently loaded ---------- */

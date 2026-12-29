@@ -93,7 +93,7 @@
   .pv-step{min-width:54px}
 }
 
-/* v2: painted illustrations */
+/* v2: illustrations (v3: two-colour prints) */
 img.pv-art, img.pv-deskart, img.pv-tabart { object-fit: cover; border-radius: 8px; border: 1px solid var(--line); background: var(--paper-2); display: block; }
 img.pv-deskart { aspect-ratio: 1 / 1; object-position: 50% 50%; }
 img.pv-tabart { display: none; }
@@ -106,5 +106,5 @@ img.pv-tabart { display: none; }
   .tabs button .dot { display: none; }
   .tabs img.pv-tabart { display: block; width: 68px; height: 50px; border-radius: 7px; }
   .tabs button[data-tab="all"]::before { content: ""; display: block; width: 68px; height: 50px; border-radius: 7px; border: 1px solid var(--line);
-    background: url("img/desk-revival.webp") 0 0/50% 50% no-repeat, url("img/desk-import.webp") 100% 0/50% 50% no-repeat, url("img/desk-closing.webp") 0 100%/50% 50% no-repeat, url("img/desk-twins.webp") 100% 100%/50% 50% no-repeat; }
+    background: url("img/desk-revival-v3.webp") 0 0/50% 50% no-repeat, url("img/desk-import-v3.webp") 100% 0/50% 50% no-repeat, url("img/desk-closing-v3.webp") 0 100%/50% 50% no-repeat, url("img/desk-twins-v3.webp") 100% 100%/50% 50% no-repeat; }
 }
